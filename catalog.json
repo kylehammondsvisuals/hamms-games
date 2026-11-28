@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-11-28T14:48:08.902Z",
+  "generatedAt": "2026-11-28T17:15:36.397Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,36 +733,54 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.152.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.001",
+          "version": "0.323.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.001",
           "sha256": null,
-          "size": 6493272644,
+          "size": 7855996581,
           "parts": [
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.001",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.001",
               "size": 1950000000,
-              "sha256": "2f265ccc6fe4174381828881bbbfe62693f009747b37dc9eb49640f737db43ee"
+              "sha256": "fa0ee1b933fdbd0bfd0d79f56587e86e21075c36797dc7739bdec06a82adca58"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.002",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.002",
               "size": 1950000000,
-              "sha256": "2caf244f6b2468701edf0473303cebde87238e989d61ebb4423e88426318f4d3"
+              "sha256": "8616e9e565cd575ac640ee4a1f4d7340b62f5ac1730cc88359a9d25a5b82fa0b"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.003",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.003",
               "size": 1950000000,
-              "sha256": "7fee2224bb8d455d7553a6149868ee26bcbc480336b9fd7d7ce0fa12724148c1"
+              "sha256": "748f519ae5299857f47b5b01ce113f66379ae49de11fdf2467998b4d0a7ef6e8"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.004",
-              "size": 643272644,
-              "sha256": "94b991d936cc567ff9aa6f6eeed02432abe25668aafae44cad7ac51403df8f5a"
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.004",
+              "size": 1950000000,
+              "sha256": "80c7518141108f26dc71b7f0ce03f62536b7759c4189fe5b0f793d6811cf7d42"
+            },
+            {
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.005",
+              "size": 55996581,
+              "sha256": "a37759f57292e491310e5b92631d6b2beb26bace718144d17e94ce7af85d069c"
             }
           ],
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-11-18",
+          "released": "2026-11-28",
           "patchNotes": [
+            {
+              "version": "0.323.0",
+              "date": "2026-11-28",
+              "changes": [
+                "New first-time setup: health & comfort notice (turn on REDUCED MOTION if the bodycam makes you sick), the online code of conduct (hold to accept), brightness, then set up your game, then the film",
+                "Full settings menu: graphics, camera comfort (shake, fisheye, motion blur, grain, flash -- all go to 0), controller, mouse, audio, gameplay",
+                "LIGHTS OUT: house-vs-house mode, offline against bots or online with a friend; buy menu, cash, rounds, sides swap",
+                "Way up: some rounds a wheelie bin sits by a porch -- climb it, up onto the roof, in through an upstairs window (your brother comes too)",
+                "Windows: open, lock, break the glass, reach in, climb through",
+                "Smarter enemies and a smarter brother; hit recap after you go down; pause menu everywhere",
+                "Old saves are cleared once: you start as a new player"
+              ]
+            },
             {
               "version": "0.152.0",
               "date": "2026-11-18",
@@ -846,36 +864,54 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.152.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.001",
+          "version": "0.323.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.001",
           "sha256": null,
-          "size": 6493272644,
+          "size": 7855996581,
           "parts": [
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.001",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.001",
               "size": 1950000000,
-              "sha256": "2f265ccc6fe4174381828881bbbfe62693f009747b37dc9eb49640f737db43ee"
+              "sha256": "fa0ee1b933fdbd0bfd0d79f56587e86e21075c36797dc7739bdec06a82adca58"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.002",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.002",
               "size": 1950000000,
-              "sha256": "2caf244f6b2468701edf0473303cebde87238e989d61ebb4423e88426318f4d3"
+              "sha256": "8616e9e565cd575ac640ee4a1f4d7340b62f5ac1730cc88359a9d25a5b82fa0b"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.003",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.003",
               "size": 1950000000,
-              "sha256": "7fee2224bb8d455d7553a6149868ee26bcbc480336b9fd7d7ce0fa12724148c1"
+              "sha256": "748f519ae5299857f47b5b01ce113f66379ae49de11fdf2467998b4d0a7ef6e8"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.152.0/OFF_THE_BOOKS_d152.zip.004",
-              "size": 643272644,
-              "sha256": "94b991d936cc567ff9aa6f6eeed02432abe25668aafae44cad7ac51403df8f5a"
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.004",
+              "size": 1950000000,
+              "sha256": "80c7518141108f26dc71b7f0ce03f62536b7759c4189fe5b0f793d6811cf7d42"
+            },
+            {
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.005",
+              "size": 55996581,
+              "sha256": "a37759f57292e491310e5b92631d6b2beb26bace718144d17e94ce7af85d069c"
             }
           ],
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-11-18",
+          "released": "2026-11-28",
           "patchNotes": [
+            {
+              "version": "0.323.0",
+              "date": "2026-11-28",
+              "changes": [
+                "New first-time setup: health & comfort notice (turn on REDUCED MOTION if the bodycam makes you sick), the online code of conduct (hold to accept), brightness, then set up your game, then the film",
+                "Full settings menu: graphics, camera comfort (shake, fisheye, motion blur, grain, flash -- all go to 0), controller, mouse, audio, gameplay",
+                "LIGHTS OUT: house-vs-house mode, offline against bots or online with a friend; buy menu, cash, rounds, sides swap",
+                "Way up: some rounds a wheelie bin sits by a porch -- climb it, up onto the roof, in through an upstairs window (your brother comes too)",
+                "Windows: open, lock, break the glass, reach in, climb through",
+                "Smarter enemies and a smarter brother; hit recap after you go down; pause menu everywhere",
+                "Old saves are cleared once: you start as a new player"
+              ]
+            },
             {
               "version": "0.152.0",
               "date": "2026-11-18",
