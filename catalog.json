@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-11-29T01:44:12.011Z",
+  "generatedAt": "2026-11-29T08:31:26.929Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,41 +733,52 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.324.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.001",
+          "version": "0.325.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.001",
           "sha256": null,
-          "size": 7842446006,
+          "size": 7842452241,
           "parts": [
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.001",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.001",
               "size": 1950000000,
-              "sha256": "aa00543e072fe815d50995567d9b66cc99eadb26d5c37bc5de3e089a7f5cdd65"
+              "sha256": "a041e6d0f3c1a5e544ad185d92528b1c0989be3faecdbe53e153c05f7583cd3f"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.002",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.002",
               "size": 1950000000,
               "sha256": "b1f7f45caecb79a294af9d27a03c1086f77148d9018317b2fc8aea22b90b99ab"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.003",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.003",
               "size": 1950000000,
               "sha256": "7bcf20f629271eade951a7bbb6809d6e8239a86b69786495b4126d9cfdb856e9"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.004",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.004",
               "size": 1950000000,
               "sha256": "698606a31fb544e6ac853a6df06e675ab25a33f913879729f20ce0d47ca307b9"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.005",
-              "size": 42446006,
-              "sha256": "9128b4d50551476b0f23db32c3bc9698438b6cbc13593d6ba68d3e870e8c0fc1"
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.005",
+              "size": 42452241,
+              "sha256": "0f9c58ab413ebde12d9371b114ce63369524b3abb433463b202235fcf17cc91e"
             }
           ],
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-11-29",
           "patchNotes": [
+            {
+              "version": "0.325.0",
+              "date": "2026-11-29",
+              "changes": [
+                "The job ends at your car: put the bags in the trunk, shut it, and leave from the driver's door. No driving, no chase. Online, either of you can end it at the car and you both go home with your half.",
+                "Loading is much faster (the road and the town are gone) and the loading bar is bigger and always moving, so you can tell the game is working",
+                "Answering the phone keeps you in first person; on an incoming call X always answers and O always declines, labelled in green and red",
+                "Bathroom: with the door shut you can still use the mirror; you can't open the job board through the wall anymore",
+                "Laptops: the game no longer overfills the graphics card's memory (the apartment went from 8 to 60 frames a second on HIGH on a 6 GB card)"
+              ]
+            },
             {
               "version": "0.324.0",
               "date": "2026-11-29",
@@ -875,41 +886,52 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.324.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.001",
+          "version": "0.325.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.001",
           "sha256": null,
-          "size": 7842446006,
+          "size": 7842452241,
           "parts": [
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.001",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.001",
               "size": 1950000000,
-              "sha256": "aa00543e072fe815d50995567d9b66cc99eadb26d5c37bc5de3e089a7f5cdd65"
+              "sha256": "a041e6d0f3c1a5e544ad185d92528b1c0989be3faecdbe53e153c05f7583cd3f"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.002",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.002",
               "size": 1950000000,
               "sha256": "b1f7f45caecb79a294af9d27a03c1086f77148d9018317b2fc8aea22b90b99ab"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.003",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.003",
               "size": 1950000000,
               "sha256": "7bcf20f629271eade951a7bbb6809d6e8239a86b69786495b4126d9cfdb856e9"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.004",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.004",
               "size": 1950000000,
               "sha256": "698606a31fb544e6ac853a6df06e675ab25a33f913879729f20ce0d47ca307b9"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.005",
-              "size": 42446006,
-              "sha256": "9128b4d50551476b0f23db32c3bc9698438b6cbc13593d6ba68d3e870e8c0fc1"
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.325.0/OFF_THE_BOOKS_d325.zip.005",
+              "size": 42452241,
+              "sha256": "0f9c58ab413ebde12d9371b114ce63369524b3abb433463b202235fcf17cc91e"
             }
           ],
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-11-29",
           "patchNotes": [
+            {
+              "version": "0.325.0",
+              "date": "2026-11-29",
+              "changes": [
+                "The job ends at your car: put the bags in the trunk, shut it, and leave from the driver's door. No driving, no chase. Online, either of you can end it at the car and you both go home with your half.",
+                "Loading is much faster (the road and the town are gone) and the loading bar is bigger and always moving, so you can tell the game is working",
+                "Answering the phone keeps you in first person; on an incoming call X always answers and O always declines, labelled in green and red",
+                "Bathroom: with the door shut you can still use the mirror; you can't open the job board through the wall anymore",
+                "Laptops: the game no longer overfills the graphics card's memory (the apartment went from 8 to 60 frames a second on HIGH on a 6 GB card)"
+              ]
+            },
             {
               "version": "0.324.0",
               "date": "2026-11-29",
