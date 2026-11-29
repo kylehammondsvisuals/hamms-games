@@ -29,6 +29,23 @@ That's it. About a minute later the store updates. Players get **UPDATE** on the
 - **Bigger than 2 GB?** Attach the game as numbered pieces of one zip instead: `Game.zip.001`, `Game.zip.002`, … (each under 2 GB). The launcher (1.3.0 and newer) downloads every piece, checks it, joins them and installs. Older launchers are told to update first.
 - Game ids: `sweetfang`, `pivot`, `brick-workshop`, `glint`, `off-the-books`, `battle-vox`, `wasteland`, `bit-bash-2026`, `dash-pack`.
 
+### Big games: updates that only download what changed (Off The Books)
+Big games (like Off The Books, 13 GB) should be published with the HAMMS publish tool instead of zips.
+Players then download **only the parts of the game that changed** (often a few hundred MB instead of 7.8 GB),
+and you only upload the changed parts too. Needs launcher 1.4.0+ (older launchers are told to update first).
+
+On the PC with the export (needs Node.js and the signed-in GitHub CLI, plus a copy of the `hamms-launcher` repo):
+```
+node hamms-launcher\tools\hamms-delta.js publish --game off-the-books --version 0.327.0 --dir "K:\path\to\OFF_THE_BOOKS_d327" --notes notes.txt
+```
+- `--dir` is the exported game folder (the one with the .exe and .pck in it).
+- It reads the last version from the store, uploads only the new parts as release `off-the-books-v0.327.0`,
+  and the store picks it up a minute later. Add `--lite` for a Low Spec build.
+- The **first** release made this way uploads the whole game once. After that, uploads are small.
+- **Never delete old releases of a game published this way.** Newer versions still download their
+  unchanged parts from them. (Every so often the tool uploads a full copy again on its own, so a version
+  never leans on too many old releases.)
+
 ### Low Spec builds
 Upload a release tagged `<game>-lite-v<version>`. Players whose PC is below the game's minimum specs are pointed to Low Spec automatically, and anyone can switch between **High** and **Low Spec** on the game's page.
 

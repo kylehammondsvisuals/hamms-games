@@ -39,6 +39,17 @@ function hashUrl(url, redirects = 0) {
   });
 }
 
+// Downloads a small JSON file from a release (no GitHub token: the file host refuses it).
+function fetchJson(url, redirects = 0) {
+  return new Promise((resolve, reject) => {
+    https.get(url, { headers: { 'User-Agent': 'hamms-store', Accept: 'application/octet-stream' } }, (res) => {
+      if ([301, 302, 307, 308].includes(res.statusCode) && redirects < 8) { res.resume(); return resolve(fetchJson(res.headers.location, redirects + 1)); }
+      if (res.statusCode !== 200) { res.resume(); return reject(new Error(`${res.statusCode} downloading ${url}`)); }
+      let body = ''; res.setEncoding('utf8'); res.on('data', (d) => (body += d)); res.on('end', () => { try { resolve(JSON.parse(body)); } catch (e) { reject(e); } });
+    }).on('error', reject);
+  });
+}
+
 const cmp = (a, b) => {
   const pa = a.split('.').map(Number), pb = b.split('.').map(Number);
   for (let i = 0; i < Math.max(pa.length, pb.length); i++) { const d = (pa[i] || 0) - (pb[i] || 0); if (d) return d; }
@@ -95,6 +106,17 @@ function readGames(dir, partner) {
         // game's .exe (ParchisParty-1.2.0.zip for ParchisParty.exe), then the biggest one.
         // A game over GitHub's 2 GB per-file limit is attached as numbered pieces of one zip:
         // Game.zip.001, Game.zip.002 ... (launcher 1.3.0+ downloads and joins them).
+        // "Only download what changed" release (made by the launcher repo's tools/hamms-delta.js):
+        // hamms-delta.json lists every chunk of the build; launcher 1.4.0+ fetches only the
+        // chunks a player doesn't already have.
+        const manifestAsset = (r.assets || []).find((a) => a.name === 'hamms-delta.json');
+        if (manifestAsset) {
+          const key = `${id.toLowerCase()}|${lite ? 'lite' : 'standard'}`;
+          if (!latest[key] || cmp(version, latest[key].version) > 0) {
+            latest[key] = { version, manifestUrl: manifestAsset.browser_download_url, exeName: null, date: (r.published_at || '').slice(0, 10), notes: notesFrom(r.body) };
+          }
+          continue;
+        }
         const pieces = (r.assets || []).filter((a) => /\.zip\.\d{3}$/i.test(a.name)).sort((a, b) => a.name.localeCompare(b.name));
         if (pieces.length) {
           const key = `${id.toLowerCase()}|${lite ? 'lite' : 'standard'}`;
@@ -134,6 +156,20 @@ function readGames(dir, partner) {
     for (const [buildId, label] of [['standard', 'High'], ['lite', 'Low Spec']]) {
       const rel = latest[`${g.id.toLowerCase()}|${buildId}`];
       if (!rel) continue;
+      if (rel.manifestUrl) {
+        const m = await fetchJson(rel.manifestUrl);
+        g.minLauncherVersion = g.minLauncherVersion && cmp(g.minLauncherVersion, '1.4.0') > 0 ? g.minLauncherVersion : '1.4.0';
+        g.builds[buildId] = {
+          label, version: rel.version, downloadUrl: rel.manifestUrl, sha256: null,
+          size: m.downloadSize, installSize: m.size,
+          delta: { manifestUrl: rel.manifestUrl },
+          executable: (buildId === 'lite' && g.liteExecutable) || g.executable,
+          launchArgs: (buildId === 'lite' && g.liteLaunchArgs) || g.launchArgs || [],
+          released: rel.date,
+          patchNotes: [{ version: rel.version, date: rel.date, changes: rel.notes.length ? rel.notes : ['Bug fixes and improvements'] }],
+        };
+        continue;
+      }
       if (rel.parts) {
         for (const pt of rel.parts) {
           if (!pt.sha256) pt.sha256 = prevHash[pt.url] || null;
