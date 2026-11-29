@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-11-28T17:15:36.397Z",
+  "generatedAt": "2026-11-29T01:44:12.011Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,41 +733,52 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.323.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.001",
+          "version": "0.324.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.001",
           "sha256": null,
-          "size": 7855996581,
+          "size": 7842446006,
           "parts": [
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.001",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.001",
               "size": 1950000000,
-              "sha256": "fa0ee1b933fdbd0bfd0d79f56587e86e21075c36797dc7739bdec06a82adca58"
+              "sha256": "aa00543e072fe815d50995567d9b66cc99eadb26d5c37bc5de3e089a7f5cdd65"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.002",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.002",
               "size": 1950000000,
-              "sha256": "8616e9e565cd575ac640ee4a1f4d7340b62f5ac1730cc88359a9d25a5b82fa0b"
+              "sha256": "b1f7f45caecb79a294af9d27a03c1086f77148d9018317b2fc8aea22b90b99ab"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.003",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.003",
               "size": 1950000000,
-              "sha256": "748f519ae5299857f47b5b01ce113f66379ae49de11fdf2467998b4d0a7ef6e8"
+              "sha256": "7bcf20f629271eade951a7bbb6809d6e8239a86b69786495b4126d9cfdb856e9"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.004",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.004",
               "size": 1950000000,
-              "sha256": "80c7518141108f26dc71b7f0ce03f62536b7759c4189fe5b0f793d6811cf7d42"
+              "sha256": "698606a31fb544e6ac853a6df06e675ab25a33f913879729f20ce0d47ca307b9"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.005",
-              "size": 55996581,
-              "sha256": "a37759f57292e491310e5b92631d6b2beb26bace718144d17e94ce7af85d069c"
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.005",
+              "size": 42446006,
+              "sha256": "9128b4d50551476b0f23db32c3bc9698438b6cbc13593d6ba68d3e870e8c0fc1"
             }
           ],
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-11-28",
+          "released": "2026-11-29",
           "patchNotes": [
+            {
+              "version": "0.324.0",
+              "date": "2026-11-29",
+              "changes": [
+                "Much smoother on laptops: the game was overfilling the graphics card's memory -- the apartment on HIGH went from 8 to 60 frames a second on a 6 GB card. Big textures are now compressed and the apartment no longer pre-loads more than the card can hold.",
+                "Fullscreen is real fullscreen now (the default); fixes the slow borderless mode",
+                "No Vacancy motel: buildings no longer pop in from a distance; the men there patrol, take cover and use the rooms instead of standing in the lot",
+                "Loading screen keeps moving and says what it is doing (the police, the road out of town); the town loads faster",
+                "The intro film is lighter (720p) so it starts without a stall"
+              ]
+            },
             {
               "version": "0.323.0",
               "date": "2026-11-28",
@@ -864,41 +875,52 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.323.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.001",
+          "version": "0.324.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.001",
           "sha256": null,
-          "size": 7855996581,
+          "size": 7842446006,
           "parts": [
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.001",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.001",
               "size": 1950000000,
-              "sha256": "fa0ee1b933fdbd0bfd0d79f56587e86e21075c36797dc7739bdec06a82adca58"
+              "sha256": "aa00543e072fe815d50995567d9b66cc99eadb26d5c37bc5de3e089a7f5cdd65"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.002",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.002",
               "size": 1950000000,
-              "sha256": "8616e9e565cd575ac640ee4a1f4d7340b62f5ac1730cc88359a9d25a5b82fa0b"
+              "sha256": "b1f7f45caecb79a294af9d27a03c1086f77148d9018317b2fc8aea22b90b99ab"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.003",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.003",
               "size": 1950000000,
-              "sha256": "748f519ae5299857f47b5b01ce113f66379ae49de11fdf2467998b4d0a7ef6e8"
+              "sha256": "7bcf20f629271eade951a7bbb6809d6e8239a86b69786495b4126d9cfdb856e9"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.004",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.004",
               "size": 1950000000,
-              "sha256": "80c7518141108f26dc71b7f0ce03f62536b7759c4189fe5b0f793d6811cf7d42"
+              "sha256": "698606a31fb544e6ac853a6df06e675ab25a33f913879729f20ce0d47ca307b9"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.323.0/OFF_THE_BOOKS_d323.zip.005",
-              "size": 55996581,
-              "sha256": "a37759f57292e491310e5b92631d6b2beb26bace718144d17e94ce7af85d069c"
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.324.0/OFF_THE_BOOKS_d324.zip.005",
+              "size": 42446006,
+              "sha256": "9128b4d50551476b0f23db32c3bc9698438b6cbc13593d6ba68d3e870e8c0fc1"
             }
           ],
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-11-28",
+          "released": "2026-11-29",
           "patchNotes": [
+            {
+              "version": "0.324.0",
+              "date": "2026-11-29",
+              "changes": [
+                "Much smoother on laptops: the game was overfilling the graphics card's memory -- the apartment on HIGH went from 8 to 60 frames a second on a 6 GB card. Big textures are now compressed and the apartment no longer pre-loads more than the card can hold.",
+                "Fullscreen is real fullscreen now (the default); fixes the slow borderless mode",
+                "No Vacancy motel: buildings no longer pop in from a distance; the men there patrol, take cover and use the rooms instead of standing in the lot",
+                "Loading screen keeps moving and says what it is doing (the police, the road out of town); the town loads faster",
+                "The intro film is lighter (720p) so it starts without a stall"
+              ]
+            },
             {
               "version": "0.323.0",
               "date": "2026-11-28",
