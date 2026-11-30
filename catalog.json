@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-11-29T21:39:49.936Z",
+  "generatedAt": "2026-11-30T01:49:03.200Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,41 +733,50 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.326.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.001",
+          "version": "0.327.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.001",
           "sha256": null,
-          "size": 7842464581,
+          "size": 7842464749,
           "parts": [
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.001",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.001",
               "size": 1950000000,
-              "sha256": "e2ea6c003e635251a27d6667ab734f7248a1413cc16eed0427e92b6b14215019"
+              "sha256": "1b2f6ea4d11a74b699a334f17e77f113cefc4f55405ce7f9dceef074d4b218a5"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.002",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.002",
               "size": 1950000000,
               "sha256": "263c18bc4fe09e990b69c88944e0b8c82ff35dab1e150cbb6a6d5764e035730d"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.003",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.003",
               "size": 1950000000,
               "sha256": "d0b5f8ed62ca4e26cd9061162a0ec81f67a9481053814014fdaf7fb1588bbc05"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.004",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.004",
               "size": 1950000000,
               "sha256": "3eab99849f008daca73a52418e912c73e1b3851f77cb366cfb6d9685aa787dba"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.005",
-              "size": 42464581,
-              "sha256": "001d1da898a1c054feee3e5f09d87279311ac5c2b1d1a136285a8768b50ea049"
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.005",
+              "size": 42464749,
+              "sha256": "9916778a84049dce54695076bf41343168e898bed439524f9c6d7b18183a879a"
             }
           ],
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-11-29",
+          "released": "2026-11-30",
           "patchNotes": [
+            {
+              "version": "0.327.0",
+              "date": "2026-11-30",
+              "changes": [
+                "Every job now uses the same bodycam view as LIGHTS OUT: your whole body holds the gun and the camera rides on your chest. The old floating first-person arms are gone.",
+                "LIGHTS OUT practice: when you go down, the round ends and the next one starts. No more watching a dead camera while your brother finishes the round.",
+                "Small fix: the captain's radio no longer throws an error if a job ends while he's talking."
+              ]
+            },
             {
               "version": "0.326.0",
               "date": "2026-11-29",
@@ -882,57 +891,56 @@
                 "Enemies and your brother take cover against walls, lean out, and react to being hit",
                 "Cars: wipers, horns, mirrors, cabin light, better pass-by and engine sound",
                 "Online: both games must be on d148"
-              ]
-            },
-            {
-              "version": "0.145.0",
-              "date": "2026-11-16",
-              "changes": [
-                "First release on the HAMMS launcher: solo, online co-op and versus",
-                "Getting out of a police car no longer spins your view",
-                "Police cars no longer fly into the air when the cops get out",
-                "Your brother gets back in the car right away when he's close"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.326.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.001",
+          "version": "0.327.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.001",
           "sha256": null,
-          "size": 7842464581,
+          "size": 7842464749,
           "parts": [
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.001",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.001",
               "size": 1950000000,
-              "sha256": "e2ea6c003e635251a27d6667ab734f7248a1413cc16eed0427e92b6b14215019"
+              "sha256": "1b2f6ea4d11a74b699a334f17e77f113cefc4f55405ce7f9dceef074d4b218a5"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.002",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.002",
               "size": 1950000000,
               "sha256": "263c18bc4fe09e990b69c88944e0b8c82ff35dab1e150cbb6a6d5764e035730d"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.003",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.003",
               "size": 1950000000,
               "sha256": "d0b5f8ed62ca4e26cd9061162a0ec81f67a9481053814014fdaf7fb1588bbc05"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.004",
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.004",
               "size": 1950000000,
               "sha256": "3eab99849f008daca73a52418e912c73e1b3851f77cb366cfb6d9685aa787dba"
             },
             {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.326.0/OFF_THE_BOOKS_d326.zip.005",
-              "size": 42464581,
-              "sha256": "001d1da898a1c054feee3e5f09d87279311ac5c2b1d1a136285a8768b50ea049"
+              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.005",
+              "size": 42464749,
+              "sha256": "9916778a84049dce54695076bf41343168e898bed439524f9c6d7b18183a879a"
             }
           ],
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-11-29",
+          "released": "2026-11-30",
           "patchNotes": [
+            {
+              "version": "0.327.0",
+              "date": "2026-11-30",
+              "changes": [
+                "Every job now uses the same bodycam view as LIGHTS OUT: your whole body holds the gun and the camera rides on your chest. The old floating first-person arms are gone.",
+                "LIGHTS OUT practice: when you go down, the round ends and the next one starts. No more watching a dead camera while your brother finishes the round.",
+                "Small fix: the captain's radio no longer throws an error if a job ends while he's talking."
+              ]
+            },
             {
               "version": "0.326.0",
               "date": "2026-11-29",
@@ -1047,16 +1055,6 @@
                 "Enemies and your brother take cover against walls, lean out, and react to being hit",
                 "Cars: wipers, horns, mirrors, cabin light, better pass-by and engine sound",
                 "Online: both games must be on d148"
-              ]
-            },
-            {
-              "version": "0.145.0",
-              "date": "2026-11-16",
-              "changes": [
-                "First release on the HAMMS launcher: solo, online co-op and versus",
-                "Getting out of a police car no longer spins your view",
-                "Police cars no longer fly into the air when the cops get out",
-                "Your brother gets back in the car right away when he's close"
               ]
             }
           ]
