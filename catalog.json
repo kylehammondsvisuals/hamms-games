@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-11-30T02:48:36.688Z",
+  "generatedAt": "2026-11-30T07:37:03.766Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,41 +733,29 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.327.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.001",
+          "version": "0.328.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.328.0/hamms-delta.json",
           "sha256": null,
-          "size": 7842464749,
-          "parts": [
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.001",
-              "size": 1950000000,
-              "sha256": "1b2f6ea4d11a74b699a334f17e77f113cefc4f55405ce7f9dceef074d4b218a5"
-            },
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.002",
-              "size": 1950000000,
-              "sha256": "263c18bc4fe09e990b69c88944e0b8c82ff35dab1e150cbb6a6d5764e035730d"
-            },
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.003",
-              "size": 1950000000,
-              "sha256": "d0b5f8ed62ca4e26cd9061162a0ec81f67a9481053814014fdaf7fb1588bbc05"
-            },
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.004",
-              "size": 1950000000,
-              "sha256": "3eab99849f008daca73a52418e912c73e1b3851f77cb366cfb6d9685aa787dba"
-            },
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.005",
-              "size": 42464749,
-              "sha256": "9916778a84049dce54695076bf41343168e898bed439524f9c6d7b18183a879a"
-            }
-          ],
+          "size": 7584961149,
+          "installSize": 13069129549,
+          "delta": {
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.328.0/hamms-delta.json"
+          },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-11-30",
           "patchNotes": [
+            {
+              "version": "0.328.0",
+              "date": "2026-11-30",
+              "changes": [
+                "Aiming while moving: his own head, helmet and glasses no longer cut into the bodycam picture as the sights come up (the \"shoulder edge\").",
+                "LIGHTS OUT: no more freeze when you change guns at the loadout -- every gun is loaded in the background as the round opens.",
+                "LIGHTS OUT online: the round ends as soon as you go down, even if your AI brother is still standing (both sides).",
+                "Black screen on NVIDIA RTX 50 cards: start the game with \"PLAY - DirectX 12 (black screen fix).bat\" in the game folder.",
+                "First update with the new HAMMS updater: after this one, updates only download the parts of the game that changed."
+              ]
+            },
             {
               "version": "0.327.0",
               "date": "2026-11-30",
@@ -878,60 +866,35 @@
                 "Online: a slow loading screen no longer drops the party",
                 "The captain's phone call no longer starts over every time you press Continue",
                 "Both players need this update to play together"
-              ]
-            },
-            {
-              "version": "0.148.0",
-              "date": "2026-11-17",
-              "changes": [
-                "New job: NO VACANCY. A cartel crew holds the Paradise Motel; the money is in Room 209 and a federal task force is ten minutes out",
-                "Six bags at the motel: two at a time to the trunk, as many trips as you dare",
-                "The apartment tablet now holds two contracts: L1 / R1 turns between them",
-                "Orders to your brother or partner are on R1 now (was L1)",
-                "Enemies and your brother take cover against walls, lean out, and react to being hit",
-                "Cars: wipers, horns, mirrors, cabin light, better pass-by and engine sound",
-                "Online: both games must be on d148"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.327.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.001",
+          "version": "0.328.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.328.0/hamms-delta.json",
           "sha256": null,
-          "size": 7842464749,
-          "parts": [
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.001",
-              "size": 1950000000,
-              "sha256": "1b2f6ea4d11a74b699a334f17e77f113cefc4f55405ce7f9dceef074d4b218a5"
-            },
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.002",
-              "size": 1950000000,
-              "sha256": "263c18bc4fe09e990b69c88944e0b8c82ff35dab1e150cbb6a6d5764e035730d"
-            },
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.003",
-              "size": 1950000000,
-              "sha256": "d0b5f8ed62ca4e26cd9061162a0ec81f67a9481053814014fdaf7fb1588bbc05"
-            },
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.004",
-              "size": 1950000000,
-              "sha256": "3eab99849f008daca73a52418e912c73e1b3851f77cb366cfb6d9685aa787dba"
-            },
-            {
-              "url": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.327.0/OFF_THE_BOOKS_d327.zip.005",
-              "size": 42464749,
-              "sha256": "9916778a84049dce54695076bf41343168e898bed439524f9c6d7b18183a879a"
-            }
-          ],
+          "size": 7584961149,
+          "installSize": 13069129549,
+          "delta": {
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.328.0/hamms-delta.json"
+          },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-11-30",
           "patchNotes": [
+            {
+              "version": "0.328.0",
+              "date": "2026-11-30",
+              "changes": [
+                "Aiming while moving: his own head, helmet and glasses no longer cut into the bodycam picture as the sights come up (the \"shoulder edge\").",
+                "LIGHTS OUT: no more freeze when you change guns at the loadout -- every gun is loaded in the background as the round opens.",
+                "LIGHTS OUT online: the round ends as soon as you go down, even if your AI brother is still standing (both sides).",
+                "Black screen on NVIDIA RTX 50 cards: start the game with \"PLAY - DirectX 12 (black screen fix).bat\" in the game folder.",
+                "First update with the new HAMMS updater: after this one, updates only download the parts of the game that changed."
+              ]
+            },
             {
               "version": "0.327.0",
               "date": "2026-11-30",
@@ -1043,24 +1006,11 @@
                 "The captain's phone call no longer starts over every time you press Continue",
                 "Both players need this update to play together"
               ]
-            },
-            {
-              "version": "0.148.0",
-              "date": "2026-11-17",
-              "changes": [
-                "New job: NO VACANCY. A cartel crew holds the Paradise Motel; the money is in Room 209 and a federal task force is ten minutes out",
-                "Six bags at the motel: two at a time to the trunk, as many trips as you dare",
-                "The apartment tablet now holds two contracts: L1 / R1 turns between them",
-                "Orders to your brother or partner are on R1 now (was L1)",
-                "Enemies and your brother take cover against walls, lean out, and react to being hit",
-                "Cars: wipers, horns, mirrors, cabin light, better pass-by and engine sound",
-                "Online: both games must be on d148"
-              ]
             }
           ]
         }
       },
-      "minLauncherVersion": "1.3.0"
+      "minLauncherVersion": "1.4.0"
     }
   ]
 }
