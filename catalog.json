@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-11-30T07:37:03.766Z",
+  "generatedAt": "2026-11-30T13:52:47.312Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,18 +733,29 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.328.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.328.0/hamms-delta.json",
+          "version": "0.329.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.329.0/hamms-delta.json",
           "sha256": null,
-          "size": 7584961149,
-          "installSize": 13069129549,
+          "size": 7584961005,
+          "installSize": 13069128845,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.328.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.329.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-11-30",
           "patchNotes": [
+            {
+              "version": "0.329.0",
+              "date": "2026-11-30",
+              "changes": [
+                "LIGHTS OUT, the houses: no more trees growing inside the other house's garage (none within 3 m of either house now).",
+                "The farmhouse garage roof is whole (a strip at its east end was missing).",
+                "The other house's garage has a door and steps into the living room, like the farmhouse's.",
+                "The stray fence gate and fence post that stood alone in the yard are gone.",
+                "A parked car in front of each garage, and the wheelie bins up onto both porch roofs are out every round."
+              ]
+            },
             {
               "version": "0.328.0",
               "date": "2026-11-30",
@@ -852,19 +863,6 @@
                 "Cops and Robbers: the robber now sees the law's partner climb into and out of the cruiser",
                 "The captain's call in the middle of a job no longer stands you still in a gunfight",
                 "Motel: the outside stairs lead onto the walkway properly, and reception is furnished",
-                "Both players need this update to play together"
-              ]
-            },
-            {
-              "version": "0.149.0",
-              "date": "2026-11-17",
-              "changes": [
-                "Online: in Cops and Robbers your partner now gets into the cruiser with you, rides beside you and gets out with you",
-                "Online: doors opened or kicked in by one player are now open for the other",
-                "Online: the other player, the people on the street and the other car move smoothly instead of lurching",
-                "Online: players take full damage from each other (the other player was three times too tough)",
-                "Online: a slow loading screen no longer drops the party",
-                "The captain's phone call no longer starts over every time you press Continue",
                 "Both players need this update to play together"
               ]
             }
@@ -872,18 +870,29 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.328.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.328.0/hamms-delta.json",
+          "version": "0.329.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.329.0/hamms-delta.json",
           "sha256": null,
-          "size": 7584961149,
-          "installSize": 13069129549,
+          "size": 7584961005,
+          "installSize": 13069128845,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.328.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.329.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-11-30",
           "patchNotes": [
+            {
+              "version": "0.329.0",
+              "date": "2026-11-30",
+              "changes": [
+                "LIGHTS OUT, the houses: no more trees growing inside the other house's garage (none within 3 m of either house now).",
+                "The farmhouse garage roof is whole (a strip at its east end was missing).",
+                "The other house's garage has a door and steps into the living room, like the farmhouse's.",
+                "The stray fence gate and fence post that stood alone in the yard are gone.",
+                "A parked car in front of each garage, and the wheelie bins up onto both porch roofs are out every round."
+              ]
+            },
             {
               "version": "0.328.0",
               "date": "2026-11-30",
@@ -991,19 +1000,6 @@
                 "Cops and Robbers: the robber now sees the law's partner climb into and out of the cruiser",
                 "The captain's call in the middle of a job no longer stands you still in a gunfight",
                 "Motel: the outside stairs lead onto the walkway properly, and reception is furnished",
-                "Both players need this update to play together"
-              ]
-            },
-            {
-              "version": "0.149.0",
-              "date": "2026-11-17",
-              "changes": [
-                "Online: in Cops and Robbers your partner now gets into the cruiser with you, rides beside you and gets out with you",
-                "Online: doors opened or kicked in by one player are now open for the other",
-                "Online: the other player, the people on the street and the other car move smoothly instead of lurching",
-                "Online: players take full damage from each other (the other player was three times too tough)",
-                "Online: a slow loading screen no longer drops the party",
-                "The captain's phone call no longer starts over every time you press Continue",
                 "Both players need this update to play together"
               ]
             }
