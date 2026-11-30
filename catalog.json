@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-11-30T13:53:17.019Z",
+  "generatedAt": "2026-11-30T19:38:42.774Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,18 +733,28 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.329.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.329.0/hamms-delta.json",
+          "version": "0.330.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.330.0/hamms-delta.json",
           "sha256": null,
-          "size": 7584961005,
-          "installSize": 13069128845,
+          "size": 7584964512,
+          "installSize": 13069132477,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.329.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.330.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-11-30",
           "patchNotes": [
+            {
+              "version": "0.330.0",
+              "date": "2026-11-30",
+              "changes": [
+                "LIGHTS OUT practice: the crew you go up against is two men, holding one house together.",
+                "The other house's garage door into the house is a real door now.",
+                "Porch lights no longer shine through the walls into the houses.",
+                "Enemy bodies fall where there is room: no more heads through walls or bodies floating off the stairs."
+              ]
+            },
             {
               "version": "0.329.0",
               "date": "2026-11-30",
@@ -849,39 +859,34 @@
                 "After a friend's game dropped, the leader's phone used to say \"busy\" until a restart. Fixed",
                 "The captain's first call: hold Circle or use Options > END THE CALL to get your phone back",
                 "Your phone number and update show on the phone's home screen and in the pause menu"
-              ]
-            },
-            {
-              "version": "0.150.0",
-              "date": "2026-11-17",
-              "changes": [
-                "New mission: LAST RIDE. An abandoned amusement park held by a local crew. Clear it out and get the four bags off the roller coaster's platform. A loud shot starts a four-minute clock before the county sheriff arrives",
-                "New online mode: BAG RACE. One bag, a car each at opposite ends of the street. Shoot each other and respawn until someone drives off with it, then it's a chase to the drop-off with no respawns",
-                "Co-op: your partner can now get in the car and ride off with you, and bags he puts in the trunk count",
-                "Co-op: both games now have the cash in the same place (a bag one player took was not always taken for the other)",
-                "Co-op: a car with your partner already sitting in it is no longer thrown across the street when you take the wheel",
-                "Cops and Robbers: the robber now sees the law's partner climb into and out of the cruiser",
-                "The captain's call in the middle of a job no longer stands you still in a gunfight",
-                "Motel: the outside stairs lead onto the walkway properly, and reception is furnished",
-                "Both players need this update to play together"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.329.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.329.0/hamms-delta.json",
+          "version": "0.330.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.330.0/hamms-delta.json",
           "sha256": null,
-          "size": 7584961005,
-          "installSize": 13069128845,
+          "size": 7584964512,
+          "installSize": 13069132477,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.329.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.330.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-11-30",
           "patchNotes": [
+            {
+              "version": "0.330.0",
+              "date": "2026-11-30",
+              "changes": [
+                "LIGHTS OUT practice: the crew you go up against is two men, holding one house together.",
+                "The other house's garage door into the house is a real door now.",
+                "Porch lights no longer shine through the walls into the houses.",
+                "Enemy bodies fall where there is room: no more heads through walls or bodies floating off the stairs."
+              ]
+            },
             {
               "version": "0.329.0",
               "date": "2026-11-30",
@@ -986,21 +991,6 @@
                 "After a friend's game dropped, the leader's phone used to say \"busy\" until a restart. Fixed",
                 "The captain's first call: hold Circle or use Options > END THE CALL to get your phone back",
                 "Your phone number and update show on the phone's home screen and in the pause menu"
-              ]
-            },
-            {
-              "version": "0.150.0",
-              "date": "2026-11-17",
-              "changes": [
-                "New mission: LAST RIDE. An abandoned amusement park held by a local crew. Clear it out and get the four bags off the roller coaster's platform. A loud shot starts a four-minute clock before the county sheriff arrives",
-                "New online mode: BAG RACE. One bag, a car each at opposite ends of the street. Shoot each other and respawn until someone drives off with it, then it's a chase to the drop-off with no respawns",
-                "Co-op: your partner can now get in the car and ride off with you, and bags he puts in the trunk count",
-                "Co-op: both games now have the cash in the same place (a bag one player took was not always taken for the other)",
-                "Co-op: a car with your partner already sitting in it is no longer thrown across the street when you take the wheel",
-                "Cops and Robbers: the robber now sees the law's partner climb into and out of the cruiser",
-                "The captain's call in the middle of a job no longer stands you still in a gunfight",
-                "Motel: the outside stairs lead onto the walkway properly, and reception is furnished",
-                "Both players need this update to play together"
               ]
             }
           ]
