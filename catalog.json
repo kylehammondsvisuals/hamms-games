@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-10T18:14:00.034Z",
+  "generatedAt": "2026-12-10T20:50:08.236Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,18 +733,30 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.374.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.374.0/hamms-delta.json",
+          "version": "0.375.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.375.0/hamms-delta.json",
           "sha256": null,
-          "size": 7432337982,
-          "installSize": 19621017064,
+          "size": 7429045281,
+          "installSize": 12492115656,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.374.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.375.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-12-10",
           "patchNotes": [
+            {
+              "version": "0.375.0",
+              "date": "2026-12-10",
+              "changes": [
+                "First-person aiming rebuilt: the sights sit steady in the middle of the screen while you walk, strafe, turn and fire, with a little weight to the gun. Your own head no longer gets in the way, and the gun pulls back instead of pushing through walls.",
+                "THE PRECINCT: three police cruisers out front with their light bars going, and a bigger light over the station.",
+                "THE PRECINCT: the evidence locker no longer makes you jump when you press X/Cross, and it uses the same hold prompt as picking up a gun.",
+                "Locker menu tidied up: nothing overlaps, card names fit, and the bar runs to the bottom of the screen.",
+                "THE PRECINCT music is calmer and quieter, with slow fades, so gunfire comes through.",
+                "No more door signs floating in the air."
+              ]
+            },
             {
               "version": "0.374.0",
               "date": "2026-12-10",
@@ -851,35 +863,36 @@
                 "Windows: open, lock, break the glass, reach in, climb through",
                 "Smarter enemies and a smarter brother; hit recap after you go down; pause menu everywhere",
                 "Old saves are cleared once: you start as a new player"
-              ]
-            },
-            {
-              "version": "0.152.0",
-              "date": "2026-11-18",
-              "changes": [
-                "NO VACANCY rebuilt on PropHaus's own Paradise Motel example map: every building, walkway, the pool, reception and the parking bays as the pack's makers laid them out",
-                "Palm trees are winter maples, the outdoor tropical plants are gone, and there is no snow under the roofs and walkways",
-                "Room 209 is at the far end of the north building's top floor; 8 rooms you can go into; both flights of stairs walk smoothly",
-                "About fifteen cartel men, rifles up on the walkways, two night staff at the reception desk",
-                "LAST RIDE: trees no longer float, and there are no gunmen at the gate or the ticket booth"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.374.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.374.0/hamms-delta.json",
+          "version": "0.375.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.375.0/hamms-delta.json",
           "sha256": null,
-          "size": 7432337982,
-          "installSize": 19621017064,
+          "size": 7429045281,
+          "installSize": 12492115656,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.374.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.375.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-12-10",
           "patchNotes": [
+            {
+              "version": "0.375.0",
+              "date": "2026-12-10",
+              "changes": [
+                "First-person aiming rebuilt: the sights sit steady in the middle of the screen while you walk, strafe, turn and fire, with a little weight to the gun. Your own head no longer gets in the way, and the gun pulls back instead of pushing through walls.",
+                "THE PRECINCT: three police cruisers out front with their light bars going, and a bigger light over the station.",
+                "THE PRECINCT: the evidence locker no longer makes you jump when you press X/Cross, and it uses the same hold prompt as picking up a gun.",
+                "Locker menu tidied up: nothing overlaps, card names fit, and the bar runs to the bottom of the screen.",
+                "THE PRECINCT music is calmer and quieter, with slow fades, so gunfire comes through.",
+                "No more door signs floating in the air."
+              ]
+            },
             {
               "version": "0.374.0",
               "date": "2026-12-10",
@@ -986,17 +999,6 @@
                 "Windows: open, lock, break the glass, reach in, climb through",
                 "Smarter enemies and a smarter brother; hit recap after you go down; pause menu everywhere",
                 "Old saves are cleared once: you start as a new player"
-              ]
-            },
-            {
-              "version": "0.152.0",
-              "date": "2026-11-18",
-              "changes": [
-                "NO VACANCY rebuilt on PropHaus's own Paradise Motel example map: every building, walkway, the pool, reception and the parking bays as the pack's makers laid them out",
-                "Palm trees are winter maples, the outdoor tropical plants are gone, and there is no snow under the roofs and walkways",
-                "Room 209 is at the far end of the north building's top floor; 8 rooms you can go into; both flights of stairs walk smoothly",
-                "About fifteen cartel men, rifles up on the walkways, two night staff at the reception desk",
-                "LAST RIDE: trees no longer float, and there are no gunmen at the gate or the ticket booth"
               ]
             }
           ]
