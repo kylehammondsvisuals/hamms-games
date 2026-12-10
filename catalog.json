@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-11-30T19:38:42.774Z",
+  "generatedAt": "2026-12-10T18:14:00.034Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,18 +733,38 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.330.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.330.0/hamms-delta.json",
+          "version": "0.374.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.374.0/hamms-delta.json",
           "sha256": null,
-          "size": 7584964512,
-          "installSize": 13069132477,
+          "size": 7432337982,
+          "installSize": 19621017064,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.330.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.374.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-11-30",
+          "released": "2026-12-10",
           "patchNotes": [
+            {
+              "version": "0.374.0",
+              "date": "2026-12-10",
+              "changes": [
+                "NEW MODE: THE PRECINCT (on the tablet, solo or co-op). Take the police station, then hold it against waves of cops that come harder and better armoured each round. Stock up at the evidence locker between waves and walk out with your cash whenever you like.",
+                "New aiming: hold aim for over the shoulder; while holding it, press B (keyboard) or R3 (controller) to go first person down the sights. Works with iron sights, red dots and holos on rifles and SMGs, and the game remembers your choice.",
+                "Gun pickups, swaps and locker buys are instant. Police carry the Viper (one pistol in the game).",
+                "Rounds go through windows and doors (doors take a little off).",
+                "Music in THE PRECINCT. The hurt-breathing sound is gone.",
+                "No more jail: when you go down you wake up back at the apartment, and the Captain calls your cell with his terms (pay him, let him front it, or tell him no).",
+                "Downed men: enemies and police can now go down wounded, crawl, and finish them off. Police drop their gun, and a partner will drag a downed cop to cover.",
+                "Take his gun: new hold-to-take prompt that matches the game, and it works on police rifles too.",
+                "Enemies are easier: fewer of them shoot at once and they miss more, especially when you're out in the open.",
+                "Health bar now animates and turns amber, then red, as you get low.",
+                "Online: no slow-motion bubble in online matches (single player keeps it).",
+                "Online: quitting mid-match tells the other player straight away; leaving LIGHTS OUT no longer sends them home twice.",
+                "Enemies carry a mix of guns and attachments. New press-start screen.",
+                "Since d330: sound on screen, the safe in every house, mini map and compass, new police tactics, bag on a cross-body strap, and many fixes."
+              ]
+            },
             {
               "version": "0.330.0",
               "date": "2026-11-30",
@@ -842,41 +862,44 @@
                 "Room 209 is at the far end of the north building's top floor; 8 rooms you can go into; both flights of stairs walk smoothly",
                 "About fifteen cartel men, rifles up on the walkways, two night staff at the reception desk",
                 "LAST RIDE: trees no longer float, and there are no gunmen at the gate or the ticket booth"
-              ]
-            },
-            {
-              "version": "0.151.0",
-              "date": "2026-11-18",
-              "changes": [
-                "Phone and online calls, rebuilt:",
-                "The phone always comes up on screen. Pressing the button fast or twice no longer parks it below the screen",
-                "Controllers that Windows sees twice (DS4Windows, Steam Input, some Bluetooth pads) now open the phone properly",
-                "Second phone button: touchpad click (PlayStation), View (Xbox) or Tab. Options / Esc has a PHONE option too",
-                "Incoming calls start on ANSWER: Cross / A picks up, Circle / B declines",
-                "A call that comes in while a menu is open waits and pops up when you close it. A bar at the top says who is calling",
-                "The phone checks its own line every few seconds and reconnects by itself. Its signal bars show whether calls can reach you",
-                "The caller sees what is happening: CONNECTING, RINGING, HE'S AT THE MAIN MENU, HIS PHONE IS OFF, or WRONG UPDATE",
-                "After a friend's game dropped, the leader's phone used to say \"busy\" until a restart. Fixed",
-                "The captain's first call: hold Circle or use Options > END THE CALL to get your phone back",
-                "Your phone number and update show on the phone's home screen and in the pause menu"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.330.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.330.0/hamms-delta.json",
+          "version": "0.374.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.374.0/hamms-delta.json",
           "sha256": null,
-          "size": 7584964512,
-          "installSize": 13069132477,
+          "size": 7432337982,
+          "installSize": 19621017064,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.330.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.374.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-11-30",
+          "released": "2026-12-10",
           "patchNotes": [
+            {
+              "version": "0.374.0",
+              "date": "2026-12-10",
+              "changes": [
+                "NEW MODE: THE PRECINCT (on the tablet, solo or co-op). Take the police station, then hold it against waves of cops that come harder and better armoured each round. Stock up at the evidence locker between waves and walk out with your cash whenever you like.",
+                "New aiming: hold aim for over the shoulder; while holding it, press B (keyboard) or R3 (controller) to go first person down the sights. Works with iron sights, red dots and holos on rifles and SMGs, and the game remembers your choice.",
+                "Gun pickups, swaps and locker buys are instant. Police carry the Viper (one pistol in the game).",
+                "Rounds go through windows and doors (doors take a little off).",
+                "Music in THE PRECINCT. The hurt-breathing sound is gone.",
+                "No more jail: when you go down you wake up back at the apartment, and the Captain calls your cell with his terms (pay him, let him front it, or tell him no).",
+                "Downed men: enemies and police can now go down wounded, crawl, and finish them off. Police drop their gun, and a partner will drag a downed cop to cover.",
+                "Take his gun: new hold-to-take prompt that matches the game, and it works on police rifles too.",
+                "Enemies are easier: fewer of them shoot at once and they miss more, especially when you're out in the open.",
+                "Health bar now animates and turns amber, then red, as you get low.",
+                "Online: no slow-motion bubble in online matches (single player keeps it).",
+                "Online: quitting mid-match tells the other player straight away; leaving LIGHTS OUT no longer sends them home twice.",
+                "Enemies carry a mix of guns and attachments. New press-start screen.",
+                "Since d330: sound on screen, the safe in every house, mini map and compass, new police tactics, bag on a cross-body strap, and many fixes."
+              ]
+            },
             {
               "version": "0.330.0",
               "date": "2026-11-30",
@@ -974,23 +997,6 @@
                 "Room 209 is at the far end of the north building's top floor; 8 rooms you can go into; both flights of stairs walk smoothly",
                 "About fifteen cartel men, rifles up on the walkways, two night staff at the reception desk",
                 "LAST RIDE: trees no longer float, and there are no gunmen at the gate or the ticket booth"
-              ]
-            },
-            {
-              "version": "0.151.0",
-              "date": "2026-11-18",
-              "changes": [
-                "Phone and online calls, rebuilt:",
-                "The phone always comes up on screen. Pressing the button fast or twice no longer parks it below the screen",
-                "Controllers that Windows sees twice (DS4Windows, Steam Input, some Bluetooth pads) now open the phone properly",
-                "Second phone button: touchpad click (PlayStation), View (Xbox) or Tab. Options / Esc has a PHONE option too",
-                "Incoming calls start on ANSWER: Cross / A picks up, Circle / B declines",
-                "A call that comes in while a menu is open waits and pops up when you close it. A bar at the top says who is calling",
-                "The phone checks its own line every few seconds and reconnects by itself. Its signal bars show whether calls can reach you",
-                "The caller sees what is happening: CONNECTING, RINGING, HE'S AT THE MAIN MENU, HIS PHONE IS OFF, or WRONG UPDATE",
-                "After a friend's game dropped, the leader's phone used to say \"busy\" until a restart. Fixed",
-                "The captain's first call: hold Circle or use Options > END THE CALL to get your phone back",
-                "Your phone number and update show on the phone's home screen and in the pause menu"
               ]
             }
           ]
