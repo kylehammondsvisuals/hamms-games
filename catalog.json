@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-10T20:50:08.236Z",
+  "generatedAt": "2026-12-11T21:28:49.272Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,18 +733,44 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.375.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.375.0/hamms-delta.json",
+          "version": "0.379.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.379.0/hamms-delta.json",
           "sha256": null,
-          "size": 7429045281,
-          "installSize": 12492115656,
+          "size": 7769496706,
+          "installSize": 21428463037,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.375.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.379.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-12-10",
+          "released": "2026-12-11",
           "patchNotes": [
+            {
+              "version": "0.379.0",
+              "date": "2026-12-11",
+              "changes": [
+                "First-person aiming now uses the bodycam's own first-person view: no more clipping or strange arms while you move. Hold aim, then press L1 (B on keyboard) to go down the sights and back.",
+                "R3 swaps shoulders again, even while aiming.",
+                "The flashlight works: it shines where your crosshair is instead of lighting your own gun.",
+                "LIGHTS OUT and the other 1v1 modes no longer show the other player's name over his head.",
+                "Rounds now go through the police station's windows.",
+                "THE PRECINCT: the station is lit by its own lamps again, with proper shadows. No more white streaks across the floors.",
+                "THE PRECINCT: the mini map is back, top left (online too).",
+                "Online: when you roll, your partner sees you roll.",
+                "Swapping guns: a press while the gun is still busy is no longer lost.",
+                "NEW MODE: THE CROSSING. A guard tower at one end of a night-time training yard. One player snipes from the tower, the other crosses the yard from cover to cover without a gun. One hit and the runner is down. The sniper gets one round every 3 seconds, and a red laser shows where he is aiming, so the runner can dodge. Best of 3 and you swap sides every round, so both players run and both snipe. Alone you play a bot the same way: pick the side you start on.",
+                "Fixed a crash when swapping guns while aiming in first person.",
+                "NEW MODE: HARDPOINT. 4v4 on a new three-lane compound at night. One hill is live at a time and moves every minute; a point a second while your team holds it alone; first to 250. Only your own team's names show over heads. Earn cash for kills, hill time and the win.",
+                "Online: the other player now sees every move you make -- rolls, slides, vaults, climbs, door kicks, the phone, stumbles -- at the right moment, and his hit zones follow his body.",
+                "The mini map no longer shows suppressed shots in HARDPOINT.",
+                "HARDPOINT, going down: a kill cam on the player who got you -- his name, his gun, how far, how hurt he is, a head shot, how many times he has had you -- and your life in one line. Deploy when you are ready (jump / CROSS), or on its own a moment later.",
+                "HARDPOINT spawns: you come back where no enemy can see you or is close, near your own team and back from the hill, facing the fight. Two seconds of spawn protection, gone the moment you fire. Forward spawns up all three lanes.",
+                "HARDPOINT: pick up a dead player's gun (hold interact over it). You come back with your own class.",
+                "HARDPOINT online: you and your friend are on opposite teams.",
+                "No slow motion in HARDPOINT.",
+                "First person down the sights (with aim held) is now R1 on a controller, not L1."
+              ]
+            },
             {
               "version": "0.375.0",
               "date": "2026-12-10",
@@ -850,37 +876,50 @@
                 "No Vacancy motel: buildings no longer pop in from a distance; the men there patrol, take cover and use the rooms instead of standing in the lot",
                 "Loading screen keeps moving and says what it is doing (the police, the road out of town); the town loads faster",
                 "The intro film is lighter (720p) so it starts without a stall"
-              ]
-            },
-            {
-              "version": "0.323.0",
-              "date": "2026-11-28",
-              "changes": [
-                "New first-time setup: health & comfort notice (turn on REDUCED MOTION if the bodycam makes you sick), the online code of conduct (hold to accept), brightness, then set up your game, then the film",
-                "Full settings menu: graphics, camera comfort (shake, fisheye, motion blur, grain, flash -- all go to 0), controller, mouse, audio, gameplay",
-                "LIGHTS OUT: house-vs-house mode, offline against bots or online with a friend; buy menu, cash, rounds, sides swap",
-                "Way up: some rounds a wheelie bin sits by a porch -- climb it, up onto the roof, in through an upstairs window (your brother comes too)",
-                "Windows: open, lock, break the glass, reach in, climb through",
-                "Smarter enemies and a smarter brother; hit recap after you go down; pause menu everywhere",
-                "Old saves are cleared once: you start as a new player"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.375.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.375.0/hamms-delta.json",
+          "version": "0.379.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.379.0/hamms-delta.json",
           "sha256": null,
-          "size": 7429045281,
-          "installSize": 12492115656,
+          "size": 7769496706,
+          "installSize": 21428463037,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.375.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.379.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-12-10",
+          "released": "2026-12-11",
           "patchNotes": [
+            {
+              "version": "0.379.0",
+              "date": "2026-12-11",
+              "changes": [
+                "First-person aiming now uses the bodycam's own first-person view: no more clipping or strange arms while you move. Hold aim, then press L1 (B on keyboard) to go down the sights and back.",
+                "R3 swaps shoulders again, even while aiming.",
+                "The flashlight works: it shines where your crosshair is instead of lighting your own gun.",
+                "LIGHTS OUT and the other 1v1 modes no longer show the other player's name over his head.",
+                "Rounds now go through the police station's windows.",
+                "THE PRECINCT: the station is lit by its own lamps again, with proper shadows. No more white streaks across the floors.",
+                "THE PRECINCT: the mini map is back, top left (online too).",
+                "Online: when you roll, your partner sees you roll.",
+                "Swapping guns: a press while the gun is still busy is no longer lost.",
+                "NEW MODE: THE CROSSING. A guard tower at one end of a night-time training yard. One player snipes from the tower, the other crosses the yard from cover to cover without a gun. One hit and the runner is down. The sniper gets one round every 3 seconds, and a red laser shows where he is aiming, so the runner can dodge. Best of 3 and you swap sides every round, so both players run and both snipe. Alone you play a bot the same way: pick the side you start on.",
+                "Fixed a crash when swapping guns while aiming in first person.",
+                "NEW MODE: HARDPOINT. 4v4 on a new three-lane compound at night. One hill is live at a time and moves every minute; a point a second while your team holds it alone; first to 250. Only your own team's names show over heads. Earn cash for kills, hill time and the win.",
+                "Online: the other player now sees every move you make -- rolls, slides, vaults, climbs, door kicks, the phone, stumbles -- at the right moment, and his hit zones follow his body.",
+                "The mini map no longer shows suppressed shots in HARDPOINT.",
+                "HARDPOINT, going down: a kill cam on the player who got you -- his name, his gun, how far, how hurt he is, a head shot, how many times he has had you -- and your life in one line. Deploy when you are ready (jump / CROSS), or on its own a moment later.",
+                "HARDPOINT spawns: you come back where no enemy can see you or is close, near your own team and back from the hill, facing the fight. Two seconds of spawn protection, gone the moment you fire. Forward spawns up all three lanes.",
+                "HARDPOINT: pick up a dead player's gun (hold interact over it). You come back with your own class.",
+                "HARDPOINT online: you and your friend are on opposite teams.",
+                "No slow motion in HARDPOINT.",
+                "First person down the sights (with aim held) is now R1 on a controller, not L1."
+              ]
+            },
             {
               "version": "0.375.0",
               "date": "2026-12-10",
@@ -986,19 +1025,6 @@
                 "No Vacancy motel: buildings no longer pop in from a distance; the men there patrol, take cover and use the rooms instead of standing in the lot",
                 "Loading screen keeps moving and says what it is doing (the police, the road out of town); the town loads faster",
                 "The intro film is lighter (720p) so it starts without a stall"
-              ]
-            },
-            {
-              "version": "0.323.0",
-              "date": "2026-11-28",
-              "changes": [
-                "New first-time setup: health & comfort notice (turn on REDUCED MOTION if the bodycam makes you sick), the online code of conduct (hold to accept), brightness, then set up your game, then the film",
-                "Full settings menu: graphics, camera comfort (shake, fisheye, motion blur, grain, flash -- all go to 0), controller, mouse, audio, gameplay",
-                "LIGHTS OUT: house-vs-house mode, offline against bots or online with a friend; buy menu, cash, rounds, sides swap",
-                "Way up: some rounds a wheelie bin sits by a porch -- climb it, up onto the roof, in through an upstairs window (your brother comes too)",
-                "Windows: open, lock, break the glass, reach in, climb through",
-                "Smarter enemies and a smarter brother; hit recap after you go down; pause menu everywhere",
-                "Old saves are cleared once: you start as a new player"
               ]
             }
           ]
