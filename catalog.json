@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-12T17:51:54.025Z",
+  "generatedAt": "2026-12-12T22:59:11.367Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,18 +733,28 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.382.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.382.0/hamms-delta.json",
+          "version": "0.383.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.383.0/hamms-delta.json",
           "sha256": null,
-          "size": 7239371845,
-          "installSize": 14870773394,
+          "size": 7236327708,
+          "installSize": 12125366769,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.382.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.383.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-12-12",
           "patchNotes": [
+            {
+              "version": "0.383.0",
+              "date": "2026-12-12",
+              "changes": [
+                "THINGS THAT BLOW UP: the square box you could see round the fires and the flash is gone.",
+                "THINGS THAT BLOW UP: no more freeze when one goes off -- the flash no longer casts shadows, and everything a blast needs is loaded with the map instead of on the first one.",
+                "THE MOTEL: the bathroom wall behind the tub was missing in rooms 106, 108, 206, 208 and 212 (you could see the snow through it, and be shot through it). It's there now, solid.",
+                "THE MOTEL: the bathroom doors in those rooms have their door frames."
+              ]
+            },
             {
               "version": "0.382.0",
               "date": "2026-12-12",
@@ -884,36 +894,34 @@
                 "Every job now uses the same bodycam view as LIGHTS OUT: your whole body holds the gun and the camera rides on your chest. The old floating first-person arms are gone.",
                 "LIGHTS OUT practice: when you go down, the round ends and the next one starts. No more watching a dead camera while your brother finishes the round.",
                 "Small fix: the captain's radio no longer throws an error if a job ends while he's talking."
-              ]
-            },
-            {
-              "version": "0.326.0",
-              "date": "2026-11-29",
-              "changes": [
-                "LIGHTS OUT can now be played on the motel and the amusement park as well as the two houses. The leader picks the map in the lobby (THE HOUSES, THE MOTEL or THE PARK); practice asks which map too.",
-                "Same rules everywhere: each map has a power box that puts the whole place's lights out, there's fog round the edge and an invisible line you can't walk past.",
-                "The defending crew can put the bag down anywhere inside the place they hold: stand where you want it, hold the button. Online, the other crew's game gets it in the same spot.",
-                "Online, the missions are back as co-op: take any job on the tablet and the two of you go together. LIGHTS OUT is its own job with its own lobby.",
-                "Versus, Bag Race and Street War are gone. It's the missions (solo with your brother, or co-op online) and LIGHTS OUT.",
-                "The loading screen for LIGHTS OUT shows the map you're going to."
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.382.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.382.0/hamms-delta.json",
+          "version": "0.383.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.383.0/hamms-delta.json",
           "sha256": null,
-          "size": 7239371845,
-          "installSize": 14870773394,
+          "size": 7236327708,
+          "installSize": 12125366769,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.382.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.383.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-12-12",
           "patchNotes": [
+            {
+              "version": "0.383.0",
+              "date": "2026-12-12",
+              "changes": [
+                "THINGS THAT BLOW UP: the square box you could see round the fires and the flash is gone.",
+                "THINGS THAT BLOW UP: no more freeze when one goes off -- the flash no longer casts shadows, and everything a blast needs is loaded with the map instead of on the first one.",
+                "THE MOTEL: the bathroom wall behind the tub was missing in rooms 106, 108, 206, 208 and 212 (you could see the snow through it, and be shot through it). It's there now, solid.",
+                "THE MOTEL: the bathroom doors in those rooms have their door frames."
+              ]
+            },
             {
               "version": "0.382.0",
               "date": "2026-12-12",
@@ -1053,18 +1061,6 @@
                 "Every job now uses the same bodycam view as LIGHTS OUT: your whole body holds the gun and the camera rides on your chest. The old floating first-person arms are gone.",
                 "LIGHTS OUT practice: when you go down, the round ends and the next one starts. No more watching a dead camera while your brother finishes the round.",
                 "Small fix: the captain's radio no longer throws an error if a job ends while he's talking."
-              ]
-            },
-            {
-              "version": "0.326.0",
-              "date": "2026-11-29",
-              "changes": [
-                "LIGHTS OUT can now be played on the motel and the amusement park as well as the two houses. The leader picks the map in the lobby (THE HOUSES, THE MOTEL or THE PARK); practice asks which map too.",
-                "Same rules everywhere: each map has a power box that puts the whole place's lights out, there's fog round the edge and an invisible line you can't walk past.",
-                "The defending crew can put the bag down anywhere inside the place they hold: stand where you want it, hold the button. Online, the other crew's game gets it in the same spot.",
-                "Online, the missions are back as co-op: take any job on the tablet and the two of you go together. LIGHTS OUT is its own job with its own lobby.",
-                "Versus, Bag Race and Street War are gone. It's the missions (solo with your brother, or co-op online) and LIGHTS OUT.",
-                "The loading screen for LIGHTS OUT shows the map you're going to."
               ]
             }
           ]
