@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-11T21:28:49.272Z",
+  "generatedAt": "2026-12-12T04:38:39.500Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,18 +733,34 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.379.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.379.0/hamms-delta.json",
+          "version": "0.380.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.380.0/hamms-delta.json",
           "sha256": null,
-          "size": 7769496706,
-          "installSize": 21428463037,
+          "size": 7705207325,
+          "installSize": 13079718877,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.379.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.380.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-12-11",
+          "released": "2026-12-12",
           "patchNotes": [
+            {
+              "version": "0.380.0",
+              "date": "2026-12-12",
+              "changes": [
+                "HARDPOINT 4v4: the game no longer freezes a few minutes into a match. A bot who died was left in his squad's orders, and once his body was cleared away the game locked up the next time the squad thought about its moves.",
+                "HARDPOINT 4v4: a bot whose target died no longer stands frozen in place for the rest of the match -- he goes back to hunting.",
+                "SNAP TO COVER (every mode): press crouch next to a wall or a barrier to put your back to it, low or tall. Aim to lean out and shoot; let go and you are back behind it. Slide along it with the stick; crouch again or pull away to leave. A small ring shows on cover you can take when you are close and looking at it.",
+                "THE CROSSING (alone): the game no longer freezes when you go down and the sides swap -- the runner you shoot at is now read in while you're on the pick screen, not in the middle of the match.",
+                "THE PRECINCT: the station is dark and moody again -- the cop cars' headlights were shining straight through the walls and washing the whole hall out white.",
+                "THE PRECINCT: hold SQUARE at the evidence locker to open it (F on keyboard).",
+                "THE PRECINCT: hold SELECT to ready up for the next wave (Enter on keyboard). SQUARE no longer does it, and SELECT no longer flips partner view during the break.",
+                "THE PRECINCT: press START for the pause menu again -- RESUME, LEAVE WITH $X (walk out with what you earned), SETTINGS, QUIT GAME.",
+                "THE PRECINCT: rounds go through the glass doors again.",
+                "The slide's sound is quieter."
+              ]
+            },
             {
               "version": "0.379.0",
               "date": "2026-12-11",
@@ -865,35 +881,40 @@
                 "Answering the phone keeps you in first person; on an incoming call X always answers and O always declines, labelled in green and red",
                 "Bathroom: with the door shut you can still use the mirror; you can't open the job board through the wall anymore",
                 "Laptops: the game no longer overfills the graphics card's memory (the apartment went from 8 to 60 frames a second on HIGH on a 6 GB card)"
-              ]
-            },
-            {
-              "version": "0.324.0",
-              "date": "2026-11-29",
-              "changes": [
-                "Much smoother on laptops: the game was overfilling the graphics card's memory -- the apartment on HIGH went from 8 to 60 frames a second on a 6 GB card. Big textures are now compressed and the apartment no longer pre-loads more than the card can hold.",
-                "Fullscreen is real fullscreen now (the default); fixes the slow borderless mode",
-                "No Vacancy motel: buildings no longer pop in from a distance; the men there patrol, take cover and use the rooms instead of standing in the lot",
-                "Loading screen keeps moving and says what it is doing (the police, the road out of town); the town loads faster",
-                "The intro film is lighter (720p) so it starts without a stall"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.379.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.379.0/hamms-delta.json",
+          "version": "0.380.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.380.0/hamms-delta.json",
           "sha256": null,
-          "size": 7769496706,
-          "installSize": 21428463037,
+          "size": 7705207325,
+          "installSize": 13079718877,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.379.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.380.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
-          "released": "2026-12-11",
+          "released": "2026-12-12",
           "patchNotes": [
+            {
+              "version": "0.380.0",
+              "date": "2026-12-12",
+              "changes": [
+                "HARDPOINT 4v4: the game no longer freezes a few minutes into a match. A bot who died was left in his squad's orders, and once his body was cleared away the game locked up the next time the squad thought about its moves.",
+                "HARDPOINT 4v4: a bot whose target died no longer stands frozen in place for the rest of the match -- he goes back to hunting.",
+                "SNAP TO COVER (every mode): press crouch next to a wall or a barrier to put your back to it, low or tall. Aim to lean out and shoot; let go and you are back behind it. Slide along it with the stick; crouch again or pull away to leave. A small ring shows on cover you can take when you are close and looking at it.",
+                "THE CROSSING (alone): the game no longer freezes when you go down and the sides swap -- the runner you shoot at is now read in while you're on the pick screen, not in the middle of the match.",
+                "THE PRECINCT: the station is dark and moody again -- the cop cars' headlights were shining straight through the walls and washing the whole hall out white.",
+                "THE PRECINCT: hold SQUARE at the evidence locker to open it (F on keyboard).",
+                "THE PRECINCT: hold SELECT to ready up for the next wave (Enter on keyboard). SQUARE no longer does it, and SELECT no longer flips partner view during the break.",
+                "THE PRECINCT: press START for the pause menu again -- RESUME, LEAVE WITH $X (walk out with what you earned), SETTINGS, QUIT GAME.",
+                "THE PRECINCT: rounds go through the glass doors again.",
+                "The slide's sound is quieter."
+              ]
+            },
             {
               "version": "0.379.0",
               "date": "2026-12-11",
@@ -1014,17 +1035,6 @@
                 "Answering the phone keeps you in first person; on an incoming call X always answers and O always declines, labelled in green and red",
                 "Bathroom: with the door shut you can still use the mirror; you can't open the job board through the wall anymore",
                 "Laptops: the game no longer overfills the graphics card's memory (the apartment went from 8 to 60 frames a second on HIGH on a 6 GB card)"
-              ]
-            },
-            {
-              "version": "0.324.0",
-              "date": "2026-11-29",
-              "changes": [
-                "Much smoother on laptops: the game was overfilling the graphics card's memory -- the apartment on HIGH went from 8 to 60 frames a second on a 6 GB card. Big textures are now compressed and the apartment no longer pre-loads more than the card can hold.",
-                "Fullscreen is real fullscreen now (the default); fixes the slow borderless mode",
-                "No Vacancy motel: buildings no longer pop in from a distance; the men there patrol, take cover and use the rooms instead of standing in the lot",
-                "Loading screen keeps moving and says what it is doing (the police, the road out of town); the town loads faster",
-                "The intro film is lighter (720p) so it starts without a stall"
               ]
             }
           ]
