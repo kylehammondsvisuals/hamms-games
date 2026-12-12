@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-12T04:38:39.500Z",
+  "generatedAt": "2026-12-12T17:51:54.025Z",
   "games": [
     {
       "id": "sweetfang",
@@ -733,18 +733,44 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.380.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.380.0/hamms-delta.json",
+          "version": "0.382.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.382.0/hamms-delta.json",
           "sha256": null,
-          "size": 7705207325,
-          "installSize": 13079718877,
+          "size": 7239371845,
+          "installSize": 14870773394,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.380.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.382.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-12-12",
           "patchNotes": [
+            {
+              "version": "0.382.0",
+              "date": "2026-12-12",
+              "changes": [
+                "NEW: THINGS THAT BLOW UP, in every mode -- red barrels, gas cans, propane tanks, light-tower generators and cars. Shoot one and it starts smoking; keep at it and it catches fire, then goes up a few seconds later (or straight away if you keep shooting). Propane tanks hiss and vent a jet of flame first.",
+                "The blast hurts everyone close to it (much less behind a wall), shakes the camera and the pad, rings your ears -- and sets off anything else that can blow up nearby. Kills from it count for whoever set it off; it never hurts your own side.",
+                "Cars and light towers stay where they were, burnt out and burning, doors and boot lids blown off. Barrels, cans and tanks are blown apart and come back later in a long match.",
+                "Where: HARDPOINT (28 of them), THE CROSSING, THE PRECINCT, and every street job, the motel, the park, LIGHTS OUT and the street war (the cars parked on the street go up too).",
+                "AIMING: the camera now comes in close over your shoulder when you aim, like The Division 2.",
+                "COVER: Gears of War-style slam -- from a few steps off you run at the wall and hit it hard (a thump, a jolt); sliding near a wall no longer snaps you into cover unless you're running and looking at it; aiming out and back in turns the right way.",
+                "A second gun showing in your hands after a lot of picking up guns and reloading is now caught and cleared.",
+                "THE PRECINCT loads much faster (its small props' textures are lighter; the walls, floors and the street keep their full detail).",
+                "THE BARN and the apartment: you no longer slide about -- you get going in a step, stop in a step and turn quicker.",
+                "NEW: THE RECORD -- 107 commendations across every mode (THE STREET, THE JOBS, THE MONEY, LIGHTS OUT, HARDPOINT, THE CROSSING, THE PRECINCT, THE BARN, THE LIFE), in four tiers: BRASS, SILVER, GOLD and BLACK BADGE. Most come in ladders -- take one and the next is already waiting with your number on it.",
+                "Every commendation pays XP and cash, more the rarer it is -- and now and then the captain doubles the cash.",
+                "ALMOST THERE: a banner when you're close to one. A few are CLASSIFIED until you earn them.",
+                "A new RECORD page in the loadout (after SKILLS): every ribbon on one board, your share of the book, your score, and the three you're closest to.",
+                "What you've already done counts: the first time you're home, everything you've already earned lands at once.",
+                "COVER: Circle while sprinting at a wall now takes cover instead of sliding past it, you can snap to cover from further away, and from a few steps off he runs in on his own legs and steps into it at the end.",
+                "COVER: stickier -- brushing the stick away no longer pulls you off the wall; you have to hold it away.",
+                "PICKING UP GUNS: no more lining the crosshair up perfectly -- right by your feet a gun is yours whichever way you look (as long as it's not behind you), and further off anywhere in the middle of the screen.",
+                "The pick-up prompt sits under the ammo counter now instead of on top of it.",
+                "Fixed a dropped magazine staying behind (or hanging in the air by the gun) if you swapped weapons while picking it up mid-reload.",
+                "NEW: THE CONSOLE in the apartment. Walk up to the TV and press the button to play -- the camera moves in to the screen and you play a retro 90s-style shooter (built on Freedoom's art and sounds, credited in the game files). Works on controller (left stick moves, right stick turns, R2 or SQUARE fires, TRIANGLE or R1 switches guns, CROSS opens doors, START or SELECT leaves) and on keyboard and mouse."
+              ]
+            },
             {
               "version": "0.380.0",
               "date": "2026-12-12",
@@ -870,35 +896,50 @@
                 "Online, the missions are back as co-op: take any job on the tablet and the two of you go together. LIGHTS OUT is its own job with its own lobby.",
                 "Versus, Bag Race and Street War are gone. It's the missions (solo with your brother, or co-op online) and LIGHTS OUT.",
                 "The loading screen for LIGHTS OUT shows the map you're going to."
-              ]
-            },
-            {
-              "version": "0.325.0",
-              "date": "2026-11-29",
-              "changes": [
-                "The job ends at your car: put the bags in the trunk, shut it, and leave from the driver's door. No driving, no chase. Online, either of you can end it at the car and you both go home with your half.",
-                "Loading is much faster (the road and the town are gone) and the loading bar is bigger and always moving, so you can tell the game is working",
-                "Answering the phone keeps you in first person; on an incoming call X always answers and O always declines, labelled in green and red",
-                "Bathroom: with the door shut you can still use the mirror; you can't open the job board through the wall anymore",
-                "Laptops: the game no longer overfills the graphics card's memory (the apartment went from 8 to 60 frames a second on HIGH on a 6 GB card)"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.380.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.380.0/hamms-delta.json",
+          "version": "0.382.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.382.0/hamms-delta.json",
           "sha256": null,
-          "size": 7705207325,
-          "installSize": 13079718877,
+          "size": 7239371845,
+          "installSize": 14870773394,
           "delta": {
-            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.380.0/hamms-delta.json"
+            "manifestUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/off-the-books-v0.382.0/hamms-delta.json"
           },
           "executable": "OFF_THE_BOOKS.exe",
           "launchArgs": [],
           "released": "2026-12-12",
           "patchNotes": [
+            {
+              "version": "0.382.0",
+              "date": "2026-12-12",
+              "changes": [
+                "NEW: THINGS THAT BLOW UP, in every mode -- red barrels, gas cans, propane tanks, light-tower generators and cars. Shoot one and it starts smoking; keep at it and it catches fire, then goes up a few seconds later (or straight away if you keep shooting). Propane tanks hiss and vent a jet of flame first.",
+                "The blast hurts everyone close to it (much less behind a wall), shakes the camera and the pad, rings your ears -- and sets off anything else that can blow up nearby. Kills from it count for whoever set it off; it never hurts your own side.",
+                "Cars and light towers stay where they were, burnt out and burning, doors and boot lids blown off. Barrels, cans and tanks are blown apart and come back later in a long match.",
+                "Where: HARDPOINT (28 of them), THE CROSSING, THE PRECINCT, and every street job, the motel, the park, LIGHTS OUT and the street war (the cars parked on the street go up too).",
+                "AIMING: the camera now comes in close over your shoulder when you aim, like The Division 2.",
+                "COVER: Gears of War-style slam -- from a few steps off you run at the wall and hit it hard (a thump, a jolt); sliding near a wall no longer snaps you into cover unless you're running and looking at it; aiming out and back in turns the right way.",
+                "A second gun showing in your hands after a lot of picking up guns and reloading is now caught and cleared.",
+                "THE PRECINCT loads much faster (its small props' textures are lighter; the walls, floors and the street keep their full detail).",
+                "THE BARN and the apartment: you no longer slide about -- you get going in a step, stop in a step and turn quicker.",
+                "NEW: THE RECORD -- 107 commendations across every mode (THE STREET, THE JOBS, THE MONEY, LIGHTS OUT, HARDPOINT, THE CROSSING, THE PRECINCT, THE BARN, THE LIFE), in four tiers: BRASS, SILVER, GOLD and BLACK BADGE. Most come in ladders -- take one and the next is already waiting with your number on it.",
+                "Every commendation pays XP and cash, more the rarer it is -- and now and then the captain doubles the cash.",
+                "ALMOST THERE: a banner when you're close to one. A few are CLASSIFIED until you earn them.",
+                "A new RECORD page in the loadout (after SKILLS): every ribbon on one board, your share of the book, your score, and the three you're closest to.",
+                "What you've already done counts: the first time you're home, everything you've already earned lands at once.",
+                "COVER: Circle while sprinting at a wall now takes cover instead of sliding past it, you can snap to cover from further away, and from a few steps off he runs in on his own legs and steps into it at the end.",
+                "COVER: stickier -- brushing the stick away no longer pulls you off the wall; you have to hold it away.",
+                "PICKING UP GUNS: no more lining the crosshair up perfectly -- right by your feet a gun is yours whichever way you look (as long as it's not behind you), and further off anywhere in the middle of the screen.",
+                "The pick-up prompt sits under the ammo counter now instead of on top of it.",
+                "Fixed a dropped magazine staying behind (or hanging in the air by the gun) if you swapped weapons while picking it up mid-reload.",
+                "NEW: THE CONSOLE in the apartment. Walk up to the TV and press the button to play -- the camera moves in to the screen and you play a retro 90s-style shooter (built on Freedoom's art and sounds, credited in the game files). Works on controller (left stick moves, right stick turns, R2 or SQUARE fires, TRIANGLE or R1 switches guns, CROSS opens doors, START or SELECT leaves) and on keyboard and mouse."
+              ]
+            },
             {
               "version": "0.380.0",
               "date": "2026-12-12",
@@ -1024,17 +1065,6 @@
                 "Online, the missions are back as co-op: take any job on the tablet and the two of you go together. LIGHTS OUT is its own job with its own lobby.",
                 "Versus, Bag Race and Street War are gone. It's the missions (solo with your brother, or co-op online) and LIGHTS OUT.",
                 "The loading screen for LIGHTS OUT shows the map you're going to."
-              ]
-            },
-            {
-              "version": "0.325.0",
-              "date": "2026-11-29",
-              "changes": [
-                "The job ends at your car: put the bags in the trunk, shut it, and leave from the driver's door. No driving, no chase. Online, either of you can end it at the car and you both go home with your half.",
-                "Loading is much faster (the road and the town are gone) and the loading bar is bigger and always moving, so you can tell the game is working",
-                "Answering the phone keeps you in first person; on an incoming call X always answers and O always declines, labelled in green and red",
-                "Bathroom: with the door shut you can still use the mirror; you can't open the job board through the wall anymore",
-                "Laptops: the game no longer overfills the graphics card's memory (the apartment went from 8 to 60 frames a second on HIGH on a 6 GB card)"
               ]
             }
           ]
