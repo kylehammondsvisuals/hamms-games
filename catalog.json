@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-12T22:59:11.367Z",
+  "generatedAt": "2026-12-16T19:54:11.458Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,27 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.62",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.62/BrickWorkshop-0.6.62.zip",
-          "sha256": "ed51236016c9e11d4f0c585677eb2f5cb3f56df2a27c9254feccdfe6bf2e5452",
-          "size": 1342315562,
+          "version": "0.6.63",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.63/BrickWorkshop-0.6.63.zip",
+          "sha256": "daa1e19c1f9a80f7350d31048e9af6b0eaaef4a31096bda5a3082045ce844033",
+          "size": 1330569783,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-11-09",
+          "released": "2026-12-16",
           "patchNotes": [
+            {
+              "version": "0.6.63",
+              "date": "2026-12-16",
+              "changes": [
+                "Merry Christmas! The workshop is decked out with a big brick Christmas tree, presents, candy canes, red and green lights, stockings and a MERRY CHRISTMAS banner",
+                "It's snowing in Brick City: snowy park, snowmen, a giant Christmas tree in the fountain and lights over the main street",
+                "3 new holiday builds on the set shelf: Christmas Tree, Snowman and Holiday Sleigh",
+                "Free Santa Hat at the mirror",
+                "Fix: seasonal sets now load for friends who join your build"
+              ]
+            },
             {
               "version": "0.6.62",
               "date": "2026-11-09",
@@ -289,13 +300,6 @@
             },
             {
               "version": "0.6.43",
-              "date": "2026-10-25",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.40",
               "date": "2026-10-25",
               "changes": [
                 "Bug fixes and improvements"
@@ -305,16 +309,27 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.6.62",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.62/BrickWorkshop-0.6.62.zip",
-          "sha256": "ed51236016c9e11d4f0c585677eb2f5cb3f56df2a27c9254feccdfe6bf2e5452",
-          "size": 1342315562,
+          "version": "0.6.63",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.63/BrickWorkshop-0.6.63.zip",
+          "sha256": "daa1e19c1f9a80f7350d31048e9af6b0eaaef4a31096bda5a3082045ce844033",
+          "size": 1330569783,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-11-09",
+          "released": "2026-12-16",
           "patchNotes": [
+            {
+              "version": "0.6.63",
+              "date": "2026-12-16",
+              "changes": [
+                "Merry Christmas! The workshop is decked out with a big brick Christmas tree, presents, candy canes, red and green lights, stockings and a MERRY CHRISTMAS banner",
+                "It's snowing in Brick City: snowy park, snowmen, a giant Christmas tree in the fountain and lights over the main street",
+                "3 new holiday builds on the set shelf: Christmas Tree, Snowman and Holiday Sleigh",
+                "Free Santa Hat at the mirror",
+                "Fix: seasonal sets now load for friends who join your build"
+              ]
+            },
             {
               "version": "0.6.62",
               "date": "2026-11-09",
@@ -373,13 +388,6 @@
             },
             {
               "version": "0.6.43",
-              "date": "2026-10-25",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.40",
               "date": "2026-10-25",
               "changes": [
                 "Bug fixes and improvements"
