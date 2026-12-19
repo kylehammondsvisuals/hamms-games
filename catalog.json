@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-19T05:49:12.361Z",
+  "generatedAt": "2026-12-19T06:49:12.760Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,24 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.64",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.64/BrickWorkshop-0.6.64.zip",
-          "sha256": "fd0e9015ab413a8f4a21547a483b6fbaa0e4680e640888e8d1c7bbcd561e5dfb",
-          "size": 1358168935,
+          "version": "0.6.65",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.65/BrickWorkshop-0.6.65.zip",
+          "sha256": "0c8368f7cffda5ffb0c83427102013169544e7ba9a6e59730f07bf6b4a3940bf",
+          "size": 1358176490,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-19",
           "patchNotes": [
+            {
+              "version": "0.6.65",
+              "date": "2026-12-19",
+              "changes": [
+                "Fix: PLAY AGAIN in Brick Manners, Brick Stumble, Bumper Cars, Bowling and Tower Topple no longer kicks you out to the workshop camera",
+                "Includes everything from 0.6.64: Brick Adventure (Pirate Cove), the holiday crew and Brick Manners"
+              ]
+            },
             {
               "version": "0.6.64",
               "date": "2026-12-19",
@@ -298,13 +306,6 @@
             },
             {
               "version": "0.6.46",
-              "date": "2026-10-25",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.44",
               "date": "2026-10-25",
               "changes": [
                 "Bug fixes and improvements"
@@ -314,16 +315,24 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.6.64",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.64/BrickWorkshop-0.6.64.zip",
-          "sha256": "fd0e9015ab413a8f4a21547a483b6fbaa0e4680e640888e8d1c7bbcd561e5dfb",
-          "size": 1358168935,
+          "version": "0.6.65",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.65/BrickWorkshop-0.6.65.zip",
+          "sha256": "0c8368f7cffda5ffb0c83427102013169544e7ba9a6e59730f07bf6b4a3940bf",
+          "size": 1358176490,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-19",
           "patchNotes": [
+            {
+              "version": "0.6.65",
+              "date": "2026-12-19",
+              "changes": [
+                "Fix: PLAY AGAIN in Brick Manners, Brick Stumble, Bumper Cars, Bowling and Tower Topple no longer kicks you out to the workshop camera",
+                "Includes everything from 0.6.64: Brick Adventure (Pirate Cove), the holiday crew and Brick Manners"
+              ]
+            },
             {
               "version": "0.6.64",
               "date": "2026-12-19",
@@ -391,13 +400,6 @@
             },
             {
               "version": "0.6.46",
-              "date": "2026-10-25",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.44",
               "date": "2026-10-25",
               "changes": [
                 "Bug fixes and improvements"
