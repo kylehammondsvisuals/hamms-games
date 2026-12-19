@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-19T09:07:11.957Z",
+  "generatedAt": "2026-12-19T16:09:20.705Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,25 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.66",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.66/BrickWorkshop-0.6.66.zip",
-          "sha256": "66871c2425ae3413714bc70f15b5f90bd625bb5461b1d923f1545a7d2c178d62",
-          "size": 1358173825,
+          "version": "0.6.67",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.67/BrickWorkshop-0.6.67.zip",
+          "sha256": "3462c41f20c70d0399c1603b668b36d5a630fd771214939a82eb8ca2a26e5233",
+          "size": 1358179538,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-19",
           "patchNotes": [
+            {
+              "version": "0.6.67",
+              "date": "2026-12-19",
+              "changes": [
+                "Fix: the Brick Boss fight in Brick Adventure no longer freezes at the start",
+                "Fix: the Shrink Ray no longer pops you back to full size before you land in Pirate Cove",
+                "Louder coin pickups"
+              ]
+            },
             {
               "version": "0.6.66",
               "date": "2026-12-19",
@@ -302,13 +311,6 @@
             {
               "version": "0.6.58",
               "date": "2026-10-28",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.56",
-              "date": "2026-10-27",
               "changes": [
                 "Bug fixes and improvements"
               ]
@@ -317,16 +319,25 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.6.66",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.66/BrickWorkshop-0.6.66.zip",
-          "sha256": "66871c2425ae3413714bc70f15b5f90bd625bb5461b1d923f1545a7d2c178d62",
-          "size": 1358173825,
+          "version": "0.6.67",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.67/BrickWorkshop-0.6.67.zip",
+          "sha256": "3462c41f20c70d0399c1603b668b36d5a630fd771214939a82eb8ca2a26e5233",
+          "size": 1358179538,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-19",
           "patchNotes": [
+            {
+              "version": "0.6.67",
+              "date": "2026-12-19",
+              "changes": [
+                "Fix: the Brick Boss fight in Brick Adventure no longer freezes at the start",
+                "Fix: the Shrink Ray no longer pops you back to full size before you land in Pirate Cove",
+                "Louder coin pickups"
+              ]
+            },
             {
               "version": "0.6.66",
               "date": "2026-12-19",
@@ -398,13 +409,6 @@
             {
               "version": "0.6.58",
               "date": "2026-10-28",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.56",
-              "date": "2026-10-27",
               "changes": [
                 "Bug fixes and improvements"
               ]
