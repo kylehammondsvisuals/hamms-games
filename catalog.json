@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-16T19:54:11.458Z",
+  "generatedAt": "2026-12-19T05:49:12.361Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,28 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.63",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.63/BrickWorkshop-0.6.63.zip",
-          "sha256": "daa1e19c1f9a80f7350d31048e9af6b0eaaef4a31096bda5a3082045ce844033",
-          "size": 1330569783,
+          "version": "0.6.64",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.64/BrickWorkshop-0.6.64.zip",
+          "sha256": "fd0e9015ab413a8f4a21547a483b6fbaa0e4680e640888e8d1c7bbcd561e5dfb",
+          "size": 1358168935,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-16",
+          "released": "2026-12-19",
           "patchNotes": [
+            {
+              "version": "0.6.64",
+              "date": "2026-12-19",
+              "changes": [
+                "NEW: Brick Adventure. Step into the Shrink Ray in the workshop and shrink down into your own sets: a single-player 3D platforming adventure with your sidekick Pip, a living 1x1 brick",
+                "First world: Pirate Cove. Find 23 Golden Bricks and 50 Doubloons, then beat the Brick Boss on his galleon",
+                "Triple jumps, backflips, long jumps, wall jumps and ledge grabs; throw Pip to hit switches and bounce off him",
+                "Unlocks: Shoulder Parrot, Pip hat and new Adventure achievements",
+                "Holiday crew: Krampus, Santa Claus and a Gingerbread builder",
+                "New Game Corner game: Brick Manners (up to 4 players)"
+              ]
+            },
             {
               "version": "0.6.63",
               "date": "2026-12-16",
@@ -293,13 +305,6 @@
             },
             {
               "version": "0.6.44",
-              "date": "2026-10-25",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.43",
               "date": "2026-10-25",
               "changes": [
                 "Bug fixes and improvements"
@@ -309,16 +314,28 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.6.63",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.63/BrickWorkshop-0.6.63.zip",
-          "sha256": "daa1e19c1f9a80f7350d31048e9af6b0eaaef4a31096bda5a3082045ce844033",
-          "size": 1330569783,
+          "version": "0.6.64",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.64/BrickWorkshop-0.6.64.zip",
+          "sha256": "fd0e9015ab413a8f4a21547a483b6fbaa0e4680e640888e8d1c7bbcd561e5dfb",
+          "size": 1358168935,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-16",
+          "released": "2026-12-19",
           "patchNotes": [
+            {
+              "version": "0.6.64",
+              "date": "2026-12-19",
+              "changes": [
+                "NEW: Brick Adventure. Step into the Shrink Ray in the workshop and shrink down into your own sets: a single-player 3D platforming adventure with your sidekick Pip, a living 1x1 brick",
+                "First world: Pirate Cove. Find 23 Golden Bricks and 50 Doubloons, then beat the Brick Boss on his galleon",
+                "Triple jumps, backflips, long jumps, wall jumps and ledge grabs; throw Pip to hit switches and bounce off him",
+                "Unlocks: Shoulder Parrot, Pip hat and new Adventure achievements",
+                "Holiday crew: Krampus, Santa Claus and a Gingerbread builder",
+                "New Game Corner game: Brick Manners (up to 4 players)"
+              ]
+            },
             {
               "version": "0.6.63",
               "date": "2026-12-16",
@@ -381,13 +398,6 @@
             },
             {
               "version": "0.6.44",
-              "date": "2026-10-25",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.43",
               "date": "2026-10-25",
               "changes": [
                 "Bug fixes and improvements"
