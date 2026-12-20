@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-19T16:09:20.705Z",
+  "generatedAt": "2026-12-20T12:23:31.563Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,28 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.67",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.67/BrickWorkshop-0.6.67.zip",
-          "sha256": "3462c41f20c70d0399c1603b668b36d5a630fd771214939a82eb8ca2a26e5233",
-          "size": 1358179538,
+          "version": "0.6.68",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.68/BrickWorkshop-0.6.68.zip",
+          "sha256": "7c25ffc245f7ecb3d583679b54213dd9aec084af39e9fe9306bc300cf5cec206",
+          "size": 1371742830,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "patchNotes": [
+            {
+              "version": "0.6.68",
+              "date": "2026-12-20",
+              "changes": [
+                "Brick Adventure: two new worlds, Orbit Station (the moon) and Dragon's Keep (a castle kingdom), each with Golden Bricks, characters and a Brick Boss fight",
+                "Fly your own Starship between worlds: dodge asteroids, blast drones, fly through rings; paint it at the Starship Dock",
+                "Rebuild the landmarks the Brick Boss knocked down from numbered brick bags, step by step, to open the way forward",
+                "Fold a paper glider with Fay and soar; take photos with the workshop camera in the adventure",
+                "Mini map, objective tracker and waypoint; every character now talks",
+                "Earn stars in each world; controller button prompts everywhere follow the device you're using"
+              ]
+            },
             {
               "version": "0.6.67",
               "date": "2026-12-19",
@@ -304,13 +316,6 @@
             {
               "version": "0.6.59",
               "date": "2026-11-07",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.58",
-              "date": "2026-10-28",
               "changes": [
                 "Bug fixes and improvements"
               ]
@@ -319,16 +324,28 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.6.67",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.67/BrickWorkshop-0.6.67.zip",
-          "sha256": "3462c41f20c70d0399c1603b668b36d5a630fd771214939a82eb8ca2a26e5233",
-          "size": 1358179538,
+          "version": "0.6.68",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.68/BrickWorkshop-0.6.68.zip",
+          "sha256": "7c25ffc245f7ecb3d583679b54213dd9aec084af39e9fe9306bc300cf5cec206",
+          "size": 1371742830,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-19",
+          "released": "2026-12-20",
           "patchNotes": [
+            {
+              "version": "0.6.68",
+              "date": "2026-12-20",
+              "changes": [
+                "Brick Adventure: two new worlds, Orbit Station (the moon) and Dragon's Keep (a castle kingdom), each with Golden Bricks, characters and a Brick Boss fight",
+                "Fly your own Starship between worlds: dodge asteroids, blast drones, fly through rings; paint it at the Starship Dock",
+                "Rebuild the landmarks the Brick Boss knocked down from numbered brick bags, step by step, to open the way forward",
+                "Fold a paper glider with Fay and soar; take photos with the workshop camera in the adventure",
+                "Mini map, objective tracker and waypoint; every character now talks",
+                "Earn stars in each world; controller button prompts everywhere follow the device you're using"
+              ]
+            },
             {
               "version": "0.6.67",
               "date": "2026-12-19",
@@ -402,13 +419,6 @@
             {
               "version": "0.6.59",
               "date": "2026-11-07",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.58",
-              "date": "2026-10-28",
               "changes": [
                 "Bug fixes and improvements"
               ]
