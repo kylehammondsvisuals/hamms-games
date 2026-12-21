@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-21T02:49:42.022Z",
+  "generatedAt": "2026-12-21T14:56:03.239Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,27 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.69",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.69/BrickWorkshop-0.6.69.zip",
-          "sha256": "7f7e4041a7a4d70f22a4511dc98eed3bcd8d436f138c5a95af5cc36ce6da8220",
-          "size": 1360736781,
+          "version": "0.6.70",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.70/BrickWorkshop-0.6.70.zip",
+          "sha256": "41eded3fd07893242315d7bb4f6b36a31fcde344d000d29fd54c1d67492e5d5c",
+          "size": 1366371990,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-21",
           "patchNotes": [
+            {
+              "version": "0.6.70",
+              "date": "2026-12-21",
+              "changes": [
+                "Brick Adventure: proper loading screens for every world; the camera comes back to you after you rebuild a landmark; crabs roam where they should; bushes, lamp posts and flag poles are solid; no more stacked-up or buried coins.",
+                "Stack Up!: a winner's celebration at the summit, then back to the workshop.",
+                "Brick City: BACK TO THE WORKSHOP in the pause menu, walls at the edge of town, a safety net if you fall off the map.",
+                "Controller: name your Gallery art, flip Photo Book pages and play record store songs on a controller.",
+                "Pet shop previews and trophy wall fixes."
+              ]
+            },
             {
               "version": "0.6.69",
               "date": "2026-12-21",
@@ -313,13 +324,6 @@
             {
               "version": "0.6.61",
               "date": "2026-11-08",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.60",
-              "date": "2026-11-07",
               "changes": [
                 "Bug fixes and improvements"
               ]
@@ -328,16 +332,27 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.6.69",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.69/BrickWorkshop-0.6.69.zip",
-          "sha256": "7f7e4041a7a4d70f22a4511dc98eed3bcd8d436f138c5a95af5cc36ce6da8220",
-          "size": 1360736781,
+          "version": "0.6.70",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.70/BrickWorkshop-0.6.70.zip",
+          "sha256": "41eded3fd07893242315d7bb4f6b36a31fcde344d000d29fd54c1d67492e5d5c",
+          "size": 1366371990,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-21",
           "patchNotes": [
+            {
+              "version": "0.6.70",
+              "date": "2026-12-21",
+              "changes": [
+                "Brick Adventure: proper loading screens for every world; the camera comes back to you after you rebuild a landmark; crabs roam where they should; bushes, lamp posts and flag poles are solid; no more stacked-up or buried coins.",
+                "Stack Up!: a winner's celebration at the summit, then back to the workshop.",
+                "Brick City: BACK TO THE WORKSHOP in the pause menu, walls at the edge of town, a safety net if you fall off the map.",
+                "Controller: name your Gallery art, flip Photo Book pages and play record store songs on a controller.",
+                "Pet shop previews and trophy wall fixes."
+              ]
+            },
             {
               "version": "0.6.69",
               "date": "2026-12-21",
@@ -420,13 +435,6 @@
             {
               "version": "0.6.61",
               "date": "2026-11-08",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.60",
-              "date": "2026-11-07",
               "changes": [
                 "Bug fixes and improvements"
               ]
