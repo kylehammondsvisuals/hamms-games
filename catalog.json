@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-21T14:56:03.239Z",
+  "generatedAt": "2026-12-22T11:52:58.636Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,26 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.70",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.70/BrickWorkshop-0.6.70.zip",
-          "sha256": "41eded3fd07893242315d7bb4f6b36a31fcde344d000d29fd54c1d67492e5d5c",
-          "size": 1366371990,
+          "version": "0.6.71",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.71/BrickWorkshop-0.6.71.zip",
+          "sha256": "a7e7ef4a357d0cb64b89d5cffab48d9d7d89ab0a851317da37eb4131f9252e78",
+          "size": 1366429651,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "patchNotes": [
+            {
+              "version": "0.6.71",
+              "date": "2026-12-22",
+              "changes": [
+                "Brick Adventure with friends: the host steps into the Shrink Ray and the whole party goes in. Fight the same enemies and the Brick Boss together; coins, Golden Bricks, brick bags, stars and achievements are shared.",
+                "Build in Adventure worlds: every world you open is now a place to build. Pick a set at the SET SHELF, then choose the world under WHERE.",
+                "Starship: a gold Fuel Dock loads your Golden Bricks for you, with a new take-off, flight and landing, aim markers and a results card.",
+                "Brick City: other builders in town can now see your emotes."
+              ]
+            },
             {
               "version": "0.6.70",
               "date": "2026-12-21",
@@ -317,13 +327,6 @@
             {
               "version": "0.6.62",
               "date": "2026-11-09",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.61",
-              "date": "2026-11-08",
               "changes": [
                 "Bug fixes and improvements"
               ]
@@ -332,16 +335,26 @@
         },
         "lite": {
           "label": "High",
-          "version": "0.6.70",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.70/BrickWorkshop-0.6.70.zip",
-          "sha256": "41eded3fd07893242315d7bb4f6b36a31fcde344d000d29fd54c1d67492e5d5c",
-          "size": 1366371990,
+          "version": "0.6.71",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.71/BrickWorkshop-0.6.71.zip",
+          "sha256": "a7e7ef4a357d0cb64b89d5cffab48d9d7d89ab0a851317da37eb4131f9252e78",
+          "size": 1366429651,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-21",
+          "released": "2026-12-22",
           "patchNotes": [
+            {
+              "version": "0.6.71",
+              "date": "2026-12-22",
+              "changes": [
+                "Brick Adventure with friends: the host steps into the Shrink Ray and the whole party goes in. Fight the same enemies and the Brick Boss together; coins, Golden Bricks, brick bags, stars and achievements are shared.",
+                "Build in Adventure worlds: every world you open is now a place to build. Pick a set at the SET SHELF, then choose the world under WHERE.",
+                "Starship: a gold Fuel Dock loads your Golden Bricks for you, with a new take-off, flight and landing, aim markers and a results card.",
+                "Brick City: other builders in town can now see your emotes."
+              ]
+            },
             {
               "version": "0.6.70",
               "date": "2026-12-21",
@@ -428,13 +441,6 @@
             {
               "version": "0.6.62",
               "date": "2026-11-09",
-              "changes": [
-                "Bug fixes and improvements"
-              ]
-            },
-            {
-              "version": "0.6.61",
-              "date": "2026-11-08",
               "changes": [
                 "Bug fixes and improvements"
               ]
