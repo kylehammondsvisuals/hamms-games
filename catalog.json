@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-23T01:56:12.414Z",
+  "generatedAt": "2026-12-24T16:03:03.519Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,28 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.72",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.72/BrickWorkshop-0.6.72.zip",
-          "sha256": "879e7c39539ec49daba156ba2b905b5f41e35db9732921db42831e54fb32165c",
-          "size": 1407814760,
+          "version": "0.6.73",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.73/BrickWorkshop-0.6.73.zip",
+          "sha256": "518886cb63eb8464c96cbc79769317fe850090411f3052c16ca30d0e79561b36",
+          "size": 1319495067,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "patchNotes": [
+            {
+              "version": "0.6.73",
+              "date": "2026-12-24",
+              "changes": [
+                "Nine new Laser Tag maps built in brick, from the mall and the Titanic to Times Square, Vegas and the Moon.",
+                "Every map has a big event mid-match. On the ship, the water rises.",
+                "Brick Raid rebuilt: start with bare hands, carry two guns, find new guns and a grapple. You and your party against the machines.",
+                "Inspect your gun: hold up on the D-pad, or press R.",
+                "Kill streaks, kill cam, gun charms and a winners circle for the top three.",
+                "Steadier online play."
+              ]
+            },
             {
               "version": "0.6.72",
               "date": "2026-12-23",
@@ -322,33 +334,34 @@
                 "Unlocks: Shoulder Parrot, Pip hat and new Adventure achievements",
                 "Holiday crew: Krampus, Santa Claus and a Gingerbread builder",
                 "New Game Corner game: Brick Manners (up to 4 players)"
-              ]
-            },
-            {
-              "version": "0.6.63",
-              "date": "2026-12-16",
-              "changes": [
-                "Merry Christmas! The workshop is decked out with a big brick Christmas tree, presents, candy canes, red and green lights, stockings and a MERRY CHRISTMAS banner",
-                "It's snowing in Brick City: snowy park, snowmen, a giant Christmas tree in the fountain and lights over the main street",
-                "3 new holiday builds on the set shelf: Christmas Tree, Snowman and Holiday Sleigh",
-                "Free Santa Hat at the mirror",
-                "Fix: seasonal sets now load for friends who join your build"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.72",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.72/BrickWorkshop-0.6.72.zip",
-          "sha256": "879e7c39539ec49daba156ba2b905b5f41e35db9732921db42831e54fb32165c",
-          "size": 1407814760,
+          "version": "0.6.73",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.73/BrickWorkshop-0.6.73.zip",
+          "sha256": "518886cb63eb8464c96cbc79769317fe850090411f3052c16ca30d0e79561b36",
+          "size": 1319495067,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-23",
+          "released": "2026-12-24",
           "patchNotes": [
+            {
+              "version": "0.6.73",
+              "date": "2026-12-24",
+              "changes": [
+                "Nine new Laser Tag maps built in brick, from the mall and the Titanic to Times Square, Vegas and the Moon.",
+                "Every map has a big event mid-match. On the ship, the water rises.",
+                "Brick Raid rebuilt: start with bare hands, carry two guns, find new guns and a grapple. You and your party against the machines.",
+                "Inspect your gun: hold up on the D-pad, or press R.",
+                "Kill streaks, kill cam, gun charms and a winners circle for the top three.",
+                "Steadier online play."
+              ]
+            },
             {
               "version": "0.6.72",
               "date": "2026-12-23",
@@ -440,17 +453,6 @@
                 "Unlocks: Shoulder Parrot, Pip hat and new Adventure achievements",
                 "Holiday crew: Krampus, Santa Claus and a Gingerbread builder",
                 "New Game Corner game: Brick Manners (up to 4 players)"
-              ]
-            },
-            {
-              "version": "0.6.63",
-              "date": "2026-12-16",
-              "changes": [
-                "Merry Christmas! The workshop is decked out with a big brick Christmas tree, presents, candy canes, red and green lights, stockings and a MERRY CHRISTMAS banner",
-                "It's snowing in Brick City: snowy park, snowmen, a giant Christmas tree in the fountain and lights over the main street",
-                "3 new holiday builds on the set shelf: Christmas Tree, Snowman and Holiday Sleigh",
-                "Free Santa Hat at the mirror",
-                "Fix: seasonal sets now load for friends who join your build"
               ]
             }
           ]
