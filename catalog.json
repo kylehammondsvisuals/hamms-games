@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-24T16:03:03.519Z",
+  "generatedAt": "2026-12-25T03:40:22.093Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,28 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.73",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.73/BrickWorkshop-0.6.73.zip",
-          "sha256": "518886cb63eb8464c96cbc79769317fe850090411f3052c16ca30d0e79561b36",
-          "size": 1319495067,
+          "version": "0.6.74",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.74/BrickWorkshop-0.6.74.zip",
+          "sha256": "22aae56ee22e8d9741a37337ecea78626836c9b9e746e09cd022d0e321a64153",
+          "size": 1382153747,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-24",
+          "released": "2026-12-25",
           "patchNotes": [
+            {
+              "version": "0.6.74",
+              "date": "2026-12-25",
+              "changes": [
+                "Mini golf in Brick City: 18 holes, on your own or against friends online.",
+                "Talk to people walking around Brick City. Get along and they become your friend.",
+                "Your phone: press P, or left on the D-pad. Text friends, invite them, or call a street friend to help on one build.",
+                "Drive from the driver's seat.",
+                "Mini games rebuilt with their own places, better lighting and new sounds.",
+                "Brick City loads much faster, and the workshop entrance has a new look."
+              ]
+            },
             {
               "version": "0.6.73",
               "date": "2026-12-24",
@@ -322,34 +334,34 @@
               "changes": [
                 "Fix: PLAY AGAIN in Brick Manners, Brick Stumble, Bumper Cars, Bowling and Tower Topple no longer kicks you out to the workshop camera",
                 "Includes everything from 0.6.64: Brick Adventure (Pirate Cove), the holiday crew and Brick Manners"
-              ]
-            },
-            {
-              "version": "0.6.64",
-              "date": "2026-12-19",
-              "changes": [
-                "NEW: Brick Adventure. Step into the Shrink Ray in the workshop and shrink down into your own sets: a single-player 3D platforming adventure with your sidekick Pip, a living 1x1 brick",
-                "First world: Pirate Cove. Find 23 Golden Bricks and 50 Doubloons, then beat the Brick Boss on his galleon",
-                "Triple jumps, backflips, long jumps, wall jumps and ledge grabs; throw Pip to hit switches and bounce off him",
-                "Unlocks: Shoulder Parrot, Pip hat and new Adventure achievements",
-                "Holiday crew: Krampus, Santa Claus and a Gingerbread builder",
-                "New Game Corner game: Brick Manners (up to 4 players)"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.73",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.73/BrickWorkshop-0.6.73.zip",
-          "sha256": "518886cb63eb8464c96cbc79769317fe850090411f3052c16ca30d0e79561b36",
-          "size": 1319495067,
+          "version": "0.6.74",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.74/BrickWorkshop-0.6.74.zip",
+          "sha256": "22aae56ee22e8d9741a37337ecea78626836c9b9e746e09cd022d0e321a64153",
+          "size": 1382153747,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-24",
+          "released": "2026-12-25",
           "patchNotes": [
+            {
+              "version": "0.6.74",
+              "date": "2026-12-25",
+              "changes": [
+                "Mini golf in Brick City: 18 holes, on your own or against friends online.",
+                "Talk to people walking around Brick City. Get along and they become your friend.",
+                "Your phone: press P, or left on the D-pad. Text friends, invite them, or call a street friend to help on one build.",
+                "Drive from the driver's seat.",
+                "Mini games rebuilt with their own places, better lighting and new sounds.",
+                "Brick City loads much faster, and the workshop entrance has a new look."
+              ]
+            },
             {
               "version": "0.6.73",
               "date": "2026-12-24",
@@ -441,18 +453,6 @@
               "changes": [
                 "Fix: PLAY AGAIN in Brick Manners, Brick Stumble, Bumper Cars, Bowling and Tower Topple no longer kicks you out to the workshop camera",
                 "Includes everything from 0.6.64: Brick Adventure (Pirate Cove), the holiday crew and Brick Manners"
-              ]
-            },
-            {
-              "version": "0.6.64",
-              "date": "2026-12-19",
-              "changes": [
-                "NEW: Brick Adventure. Step into the Shrink Ray in the workshop and shrink down into your own sets: a single-player 3D platforming adventure with your sidekick Pip, a living 1x1 brick",
-                "First world: Pirate Cove. Find 23 Golden Bricks and 50 Doubloons, then beat the Brick Boss on his galleon",
-                "Triple jumps, backflips, long jumps, wall jumps and ledge grabs; throw Pip to hit switches and bounce off him",
-                "Unlocks: Shoulder Parrot, Pip hat and new Adventure achievements",
-                "Holiday crew: Krampus, Santa Claus and a Gingerbread builder",
-                "New Game Corner game: Brick Manners (up to 4 players)"
               ]
             }
           ]
