@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-26T04:20:54.307Z",
+  "generatedAt": "2026-12-26T15:55:28.352Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,25 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.76",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.76/BrickWorkshop-0.6.76.zip",
-          "sha256": "27a4cfe3ab0b978734b40b6bdfb38ae204057f5d3da92ad634be7feb10e2fbc6",
-          "size": 1430261331,
+          "version": "0.6.77",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.77/BrickWorkshop-0.6.77.zip",
+          "sha256": "67d3446c9f49630f033d67134aa49dc16d994cc673d006f1df62a7f2387d6097",
+          "size": 1430274039,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-26",
           "patchNotes": [
+            {
+              "version": "0.6.77",
+              "date": "2026-12-26",
+              "changes": [
+                "No more invisible walls: every Laser Tag map was gone over, and you only bump into what you can see. The real edge of a map lights up as you get close.",
+                "Bigger raids: the whole of every raid island is open now, with more to find and more machines out there.",
+                "The phone works properly on a controller: one press, one step, hold to run down a list, right stick to scroll."
+              ]
+            },
             {
               "version": "0.6.76",
               "date": "2026-12-26",
@@ -328,31 +337,31 @@
                 "Fold a paper glider with Fay and soar; take photos with the workshop camera in the adventure",
                 "Mini map, objective tracker and waypoint; every character now talks",
                 "Earn stars in each world; controller button prompts everywhere follow the device you're using"
-              ]
-            },
-            {
-              "version": "0.6.67",
-              "date": "2026-12-19",
-              "changes": [
-                "Fix: the Brick Boss fight in Brick Adventure no longer freezes at the start",
-                "Fix: the Shrink Ray no longer pops you back to full size before you land in Pirate Cove",
-                "Louder coin pickups"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.76",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.76/BrickWorkshop-0.6.76.zip",
-          "sha256": "27a4cfe3ab0b978734b40b6bdfb38ae204057f5d3da92ad634be7feb10e2fbc6",
-          "size": 1430261331,
+          "version": "0.6.77",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.77/BrickWorkshop-0.6.77.zip",
+          "sha256": "67d3446c9f49630f033d67134aa49dc16d994cc673d006f1df62a7f2387d6097",
+          "size": 1430274039,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-26",
           "patchNotes": [
+            {
+              "version": "0.6.77",
+              "date": "2026-12-26",
+              "changes": [
+                "No more invisible walls: every Laser Tag map was gone over, and you only bump into what you can see. The real edge of a map lights up as you get close.",
+                "Bigger raids: the whole of every raid island is open now, with more to find and more machines out there.",
+                "The phone works properly on a controller: one press, one step, hold to run down a list, right stick to scroll."
+              ]
+            },
             {
               "version": "0.6.76",
               "date": "2026-12-26",
@@ -450,15 +459,6 @@
                 "Fold a paper glider with Fay and soar; take photos with the workshop camera in the adventure",
                 "Mini map, objective tracker and waypoint; every character now talks",
                 "Earn stars in each world; controller button prompts everywhere follow the device you're using"
-              ]
-            },
-            {
-              "version": "0.6.67",
-              "date": "2026-12-19",
-              "changes": [
-                "Fix: the Brick Boss fight in Brick Adventure no longer freezes at the start",
-                "Fix: the Shrink Ray no longer pops you back to full size before you land in Pirate Cove",
-                "Louder coin pickups"
               ]
             }
           ]
