@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-25T03:40:22.093Z",
+  "generatedAt": "2026-12-26T01:14:44.203Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,28 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.74",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.74/BrickWorkshop-0.6.74.zip",
-          "sha256": "22aae56ee22e8d9741a37337ecea78626836c9b9e746e09cd022d0e321a64153",
-          "size": 1382153747,
+          "version": "0.6.75",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.75/BrickWorkshop-0.6.75.zip",
+          "sha256": "b845c9dcd235be874e689d31764f69cd38402759aabdab55b7fe224a67ad9d8a",
+          "size": 1418524055,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-25",
+          "released": "2026-12-26",
           "patchNotes": [
+            {
+              "version": "0.6.75",
+              "date": "2026-12-26",
+              "changes": [
+                "New story: The Unbuilder. Buildings are vanishing from Brick City, brick by brick. Six missions with voices and cutscenes. When your phone rings, answer it.",
+                "Play the story together: pause during a mission and ask your party along.",
+                "A camera on your phone: photos and selfies with zoom, filters, poses and faces, saved in your gallery.",
+                "Hair doesn't poke through hats any more, on any style.",
+                "Mini golf rounds can't get stuck, and the other players wait for their turn on the grass.",
+                "Fixed a crash when you level up, and people standing inside walls in Brick Adventure."
+              ]
+            },
             {
               "version": "0.6.74",
               "date": "2026-12-25",
@@ -326,30 +338,34 @@
                 "Fix: no more flickering ground in Brick Adventure's Pirate Cove",
                 "Fix: PLAY AGAIN in the Game Corner no longer kicks you out to the workshop camera",
                 "Smoother Game Corner games"
-              ]
-            },
-            {
-              "version": "0.6.65",
-              "date": "2026-12-19",
-              "changes": [
-                "Fix: PLAY AGAIN in Brick Manners, Brick Stumble, Bumper Cars, Bowling and Tower Topple no longer kicks you out to the workshop camera",
-                "Includes everything from 0.6.64: Brick Adventure (Pirate Cove), the holiday crew and Brick Manners"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.74",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.74/BrickWorkshop-0.6.74.zip",
-          "sha256": "22aae56ee22e8d9741a37337ecea78626836c9b9e746e09cd022d0e321a64153",
-          "size": 1382153747,
+          "version": "0.6.75",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.75/BrickWorkshop-0.6.75.zip",
+          "sha256": "b845c9dcd235be874e689d31764f69cd38402759aabdab55b7fe224a67ad9d8a",
+          "size": 1418524055,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-25",
+          "released": "2026-12-26",
           "patchNotes": [
+            {
+              "version": "0.6.75",
+              "date": "2026-12-26",
+              "changes": [
+                "New story: The Unbuilder. Buildings are vanishing from Brick City, brick by brick. Six missions with voices and cutscenes. When your phone rings, answer it.",
+                "Play the story together: pause during a mission and ask your party along.",
+                "A camera on your phone: photos and selfies with zoom, filters, poses and faces, saved in your gallery.",
+                "Hair doesn't poke through hats any more, on any style.",
+                "Mini golf rounds can't get stuck, and the other players wait for their turn on the grass.",
+                "Fixed a crash when you level up, and people standing inside walls in Brick Adventure."
+              ]
+            },
             {
               "version": "0.6.74",
               "date": "2026-12-25",
@@ -445,14 +461,6 @@
                 "Fix: no more flickering ground in Brick Adventure's Pirate Cove",
                 "Fix: PLAY AGAIN in the Game Corner no longer kicks you out to the workshop camera",
                 "Smoother Game Corner games"
-              ]
-            },
-            {
-              "version": "0.6.65",
-              "date": "2026-12-19",
-              "changes": [
-                "Fix: PLAY AGAIN in Brick Manners, Brick Stumble, Bumper Cars, Bowling and Tower Topple no longer kicks you out to the workshop camera",
-                "Includes everything from 0.6.64: Brick Adventure (Pirate Cove), the holiday crew and Brick Manners"
               ]
             }
           ]
