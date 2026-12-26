@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-26T01:14:44.203Z",
+  "generatedAt": "2026-12-26T04:20:54.307Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,24 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.75",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.75/BrickWorkshop-0.6.75.zip",
-          "sha256": "b845c9dcd235be874e689d31764f69cd38402759aabdab55b7fe224a67ad9d8a",
-          "size": 1418524055,
+          "version": "0.6.76",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.76/BrickWorkshop-0.6.76.zip",
+          "sha256": "27a4cfe3ab0b978734b40b6bdfb38ae204057f5d3da92ad634be7feb10e2fbc6",
+          "size": 1430261331,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-26",
           "patchNotes": [
+            {
+              "version": "0.6.76",
+              "date": "2026-12-26",
+              "changes": [
+                "Mini golf takes turns now: one golfer putts while everybody else watches, and the screen says whose turn it is.",
+                "New loading screen paintings for the maps, the mini games and every adventure world."
+              ]
+            },
             {
               "version": "0.6.75",
               "date": "2026-12-26",
@@ -329,31 +337,30 @@
                 "Fix: the Brick Boss fight in Brick Adventure no longer freezes at the start",
                 "Fix: the Shrink Ray no longer pops you back to full size before you land in Pirate Cove",
                 "Louder coin pickups"
-              ]
-            },
-            {
-              "version": "0.6.66",
-              "date": "2026-12-19",
-              "changes": [
-                "Fix: no more flickering ground in Brick Adventure's Pirate Cove",
-                "Fix: PLAY AGAIN in the Game Corner no longer kicks you out to the workshop camera",
-                "Smoother Game Corner games"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.75",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.75/BrickWorkshop-0.6.75.zip",
-          "sha256": "b845c9dcd235be874e689d31764f69cd38402759aabdab55b7fe224a67ad9d8a",
-          "size": 1418524055,
+          "version": "0.6.76",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.76/BrickWorkshop-0.6.76.zip",
+          "sha256": "27a4cfe3ab0b978734b40b6bdfb38ae204057f5d3da92ad634be7feb10e2fbc6",
+          "size": 1430261331,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-26",
           "patchNotes": [
+            {
+              "version": "0.6.76",
+              "date": "2026-12-26",
+              "changes": [
+                "Mini golf takes turns now: one golfer putts while everybody else watches, and the screen says whose turn it is.",
+                "New loading screen paintings for the maps, the mini games and every adventure world."
+              ]
+            },
             {
               "version": "0.6.75",
               "date": "2026-12-26",
@@ -452,15 +459,6 @@
                 "Fix: the Brick Boss fight in Brick Adventure no longer freezes at the start",
                 "Fix: the Shrink Ray no longer pops you back to full size before you land in Pirate Cove",
                 "Louder coin pickups"
-              ]
-            },
-            {
-              "version": "0.6.66",
-              "date": "2026-12-19",
-              "changes": [
-                "Fix: no more flickering ground in Brick Adventure's Pirate Cove",
-                "Fix: PLAY AGAIN in the Game Corner no longer kicks you out to the workshop camera",
-                "Smoother Game Corner games"
               ]
             }
           ]
