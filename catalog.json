@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-26T15:55:28.352Z",
+  "generatedAt": "2026-12-27T00:50:33.056Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,25 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.77",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.77/BrickWorkshop-0.6.77.zip",
-          "sha256": "67d3446c9f49630f033d67134aa49dc16d994cc673d006f1df62a7f2387d6097",
-          "size": 1430274039,
+          "version": "0.6.78",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.78/BrickWorkshop-0.6.78.zip",
+          "sha256": "d477b9dbc0745d428e00f11a23624dfb73eacf3600b085e7189c417b8b23274a",
+          "size": 1434961391,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-26",
+          "released": "2026-12-27",
           "patchNotes": [
+            {
+              "version": "0.6.78",
+              "date": "2026-12-27",
+              "changes": [
+                "New mini game, Brick Aces: jets and helicopters, six against six. Cockpit or outside view, dogfights, bombing runs, and a friend can ride as your gunner.",
+                "Three places to fly: Brick Islands, Neon City at midnight and Red Canyon at sundown.",
+                "Every match opens with a film on the carrier, then you launch off the deck."
+              ]
+            },
             {
               "version": "0.6.77",
               "date": "2026-12-26",
@@ -325,34 +334,31 @@
                 "More stars in every Adventure world, and every map redrawn as a clean game map",
                 "New characters and quests: Dr. Fern's dino eggs, Mayor Penny's band and more",
                 "50 new Picture Builds about life right now"
-              ]
-            },
-            {
-              "version": "0.6.68",
-              "date": "2026-12-20",
-              "changes": [
-                "Brick Adventure: two new worlds, Orbit Station (the moon) and Dragon's Keep (a castle kingdom), each with Golden Bricks, characters and a Brick Boss fight",
-                "Fly your own Starship between worlds: dodge asteroids, blast drones, fly through rings; paint it at the Starship Dock",
-                "Rebuild the landmarks the Brick Boss knocked down from numbered brick bags, step by step, to open the way forward",
-                "Fold a paper glider with Fay and soar; take photos with the workshop camera in the adventure",
-                "Mini map, objective tracker and waypoint; every character now talks",
-                "Earn stars in each world; controller button prompts everywhere follow the device you're using"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.77",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.77/BrickWorkshop-0.6.77.zip",
-          "sha256": "67d3446c9f49630f033d67134aa49dc16d994cc673d006f1df62a7f2387d6097",
-          "size": 1430274039,
+          "version": "0.6.78",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.78/BrickWorkshop-0.6.78.zip",
+          "sha256": "d477b9dbc0745d428e00f11a23624dfb73eacf3600b085e7189c417b8b23274a",
+          "size": 1434961391,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-26",
+          "released": "2026-12-27",
           "patchNotes": [
+            {
+              "version": "0.6.78",
+              "date": "2026-12-27",
+              "changes": [
+                "New mini game, Brick Aces: jets and helicopters, six against six. Cockpit or outside view, dogfights, bombing runs, and a friend can ride as your gunner.",
+                "Three places to fly: Brick Islands, Neon City at midnight and Red Canyon at sundown.",
+                "Every match opens with a film on the carrier, then you launch off the deck."
+              ]
+            },
             {
               "version": "0.6.77",
               "date": "2026-12-26",
@@ -447,18 +453,6 @@
                 "More stars in every Adventure world, and every map redrawn as a clean game map",
                 "New characters and quests: Dr. Fern's dino eggs, Mayor Penny's band and more",
                 "50 new Picture Builds about life right now"
-              ]
-            },
-            {
-              "version": "0.6.68",
-              "date": "2026-12-20",
-              "changes": [
-                "Brick Adventure: two new worlds, Orbit Station (the moon) and Dragon's Keep (a castle kingdom), each with Golden Bricks, characters and a Brick Boss fight",
-                "Fly your own Starship between worlds: dodge asteroids, blast drones, fly through rings; paint it at the Starship Dock",
-                "Rebuild the landmarks the Brick Boss knocked down from numbered brick bags, step by step, to open the way forward",
-                "Fold a paper glider with Fay and soar; take photos with the workshop camera in the adventure",
-                "Mini map, objective tracker and waypoint; every character now talks",
-                "Earn stars in each world; controller button prompts everywhere follow the device you're using"
               ]
             }
           ]
