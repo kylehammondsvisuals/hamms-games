@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-27T05:14:09.725Z",
+  "generatedAt": "2026-12-27T14:57:09.788Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,25 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.79",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.79/BrickWorkshop-0.6.79.zip",
-          "sha256": "2af8b61810deb7f37385d22e9c6c47e6112e89493c0b42ae313565d59d7d0e4a",
-          "size": 1435042327,
+          "version": "0.6.80",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.80/BrickWorkshop-0.6.80.zip",
+          "sha256": "57c2edf1516bf1aa8b3ae27b724a873170c281a60940ba180f218b59502e488e",
+          "size": 1439758604,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-27",
           "patchNotes": [
+            {
+              "version": "0.6.80",
+              "date": "2026-12-27",
+              "changes": [
+                "New mini game: Brick Gambit, chess where the pieces fight. Every capture is a duel, with real sword and magic moves. Play the computer, a friend on the couch or online. Climb a ladder of ten rivals, solve 120 puzzles, or learn the game in ten lessons. Three castles to play in. Works on controller, mouse and touch.",
+                "New Year's in the workshop and Brick City: a countdown tower with a ball that comes down at midnight, balloons, and fireworks after dark.",
+                "There's a flat beach ball somewhere in your workshop. Find it, blow it up, kick it about."
+              ]
+            },
             {
               "version": "0.6.79",
               "date": "2026-12-27",
@@ -322,33 +331,31 @@
                 "Build in Adventure worlds: every world you open is now a place to build. Pick a set at the SET SHELF, then choose the world under WHERE.",
                 "Starship: a gold Fuel Dock loads your Golden Bricks for you, with a new take-off, flight and landing, aim markers and a results card.",
                 "Brick City: other builders in town can now see your emotes."
-              ]
-            },
-            {
-              "version": "0.6.70",
-              "date": "2026-12-21",
-              "changes": [
-                "Brick Adventure: proper loading screens for every world; the camera comes back to you after you rebuild a landmark; crabs roam where they should; bushes, lamp posts and flag poles are solid; no more stacked-up or buried coins.",
-                "Stack Up!: a winner's celebration at the summit, then back to the workshop.",
-                "Brick City: BACK TO THE WORKSHOP in the pause menu, walls at the edge of town, a safety net if you fall off the map.",
-                "Controller: name your Gallery art, flip Photo Book pages and play record store songs on a controller.",
-                "Pet shop previews and trophy wall fixes."
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.79",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.79/BrickWorkshop-0.6.79.zip",
-          "sha256": "2af8b61810deb7f37385d22e9c6c47e6112e89493c0b42ae313565d59d7d0e4a",
-          "size": 1435042327,
+          "version": "0.6.80",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.80/BrickWorkshop-0.6.80.zip",
+          "sha256": "57c2edf1516bf1aa8b3ae27b724a873170c281a60940ba180f218b59502e488e",
+          "size": 1439758604,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-27",
           "patchNotes": [
+            {
+              "version": "0.6.80",
+              "date": "2026-12-27",
+              "changes": [
+                "New mini game: Brick Gambit, chess where the pieces fight. Every capture is a duel, with real sword and magic moves. Play the computer, a friend on the couch or online. Climb a ladder of ten rivals, solve 120 puzzles, or learn the game in ten lessons. Three castles to play in. Works on controller, mouse and touch.",
+                "New Year's in the workshop and Brick City: a countdown tower with a ball that comes down at midnight, balloons, and fireworks after dark.",
+                "There's a flat beach ball somewhere in your workshop. Find it, blow it up, kick it about."
+              ]
+            },
             {
               "version": "0.6.79",
               "date": "2026-12-27",
@@ -440,17 +447,6 @@
                 "Build in Adventure worlds: every world you open is now a place to build. Pick a set at the SET SHELF, then choose the world under WHERE.",
                 "Starship: a gold Fuel Dock loads your Golden Bricks for you, with a new take-off, flight and landing, aim markers and a results card.",
                 "Brick City: other builders in town can now see your emotes."
-              ]
-            },
-            {
-              "version": "0.6.70",
-              "date": "2026-12-21",
-              "changes": [
-                "Brick Adventure: proper loading screens for every world; the camera comes back to you after you rebuild a landmark; crabs roam where they should; bushes, lamp posts and flag poles are solid; no more stacked-up or buried coins.",
-                "Stack Up!: a winner's celebration at the summit, then back to the workshop.",
-                "Brick City: BACK TO THE WORKSHOP in the pause menu, walls at the edge of town, a safety net if you fall off the map.",
-                "Controller: name your Gallery art, flip Photo Book pages and play record store songs on a controller.",
-                "Pet shop previews and trophy wall fixes."
               ]
             }
           ]
