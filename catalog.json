@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-27T14:57:09.788Z",
+  "generatedAt": "2026-12-27T20:00:00.484Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,25 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.80",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.80/BrickWorkshop-0.6.80.zip",
-          "sha256": "57c2edf1516bf1aa8b3ae27b724a873170c281a60940ba180f218b59502e488e",
-          "size": 1439758604,
+          "version": "0.6.81",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.81/BrickWorkshop-0.6.81.zip",
+          "sha256": "73f0c9b3a254f4450b41afde3b710f68891f5cf6318730c65ee1b3bd4beefb42",
+          "size": 1446968401,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-27",
           "patchNotes": [
+            {
+              "version": "0.6.81",
+              "date": "2026-12-27",
+              "changes": [
+                "New: Your Home. Come to the crossroads and pick a life: a farm out in the valley or a lot in the city. Switch whenever you like. Build your own house out of whole walls, floors, stairs, roofs and doors, then furnish it.",
+                "Farm: raise brick cows, sheep, pigs, chickens and ducks and sell what they make. City: take photos for people, grow your followers and sign sponsors. Both earn studs and stars.",
+                "Visit the homes of people in your party to help out, trade, leave a like or a prank, or try the Break-In Challenge. Nobody can take or break your things."
+              ]
+            },
             {
               "version": "0.6.80",
               "date": "2026-12-27",
@@ -321,32 +330,31 @@
                 "Laser Tag specials: near-invisible Ghost, a healing Medic Can, or a Barrier wall of light. Pick one in your loadout.",
                 "Every Laser Tag mode can now be played in the Adventure worlds.",
                 "Four new songs, plus new voices for the hosts, your pilot and the soldiers."
-              ]
-            },
-            {
-              "version": "0.6.71",
-              "date": "2026-12-22",
-              "changes": [
-                "Brick Adventure with friends: the host steps into the Shrink Ray and the whole party goes in. Fight the same enemies and the Brick Boss together; coins, Golden Bricks, brick bags, stars and achievements are shared.",
-                "Build in Adventure worlds: every world you open is now a place to build. Pick a set at the SET SHELF, then choose the world under WHERE.",
-                "Starship: a gold Fuel Dock loads your Golden Bricks for you, with a new take-off, flight and landing, aim markers and a results card.",
-                "Brick City: other builders in town can now see your emotes."
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.80",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.80/BrickWorkshop-0.6.80.zip",
-          "sha256": "57c2edf1516bf1aa8b3ae27b724a873170c281a60940ba180f218b59502e488e",
-          "size": 1439758604,
+          "version": "0.6.81",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.81/BrickWorkshop-0.6.81.zip",
+          "sha256": "73f0c9b3a254f4450b41afde3b710f68891f5cf6318730c65ee1b3bd4beefb42",
+          "size": 1446968401,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-27",
           "patchNotes": [
+            {
+              "version": "0.6.81",
+              "date": "2026-12-27",
+              "changes": [
+                "New: Your Home. Come to the crossroads and pick a life: a farm out in the valley or a lot in the city. Switch whenever you like. Build your own house out of whole walls, floors, stairs, roofs and doors, then furnish it.",
+                "Farm: raise brick cows, sheep, pigs, chickens and ducks and sell what they make. City: take photos for people, grow your followers and sign sponsors. Both earn studs and stars.",
+                "Visit the homes of people in your party to help out, trade, leave a like or a prank, or try the Break-In Challenge. Nobody can take or break your things."
+              ]
+            },
             {
               "version": "0.6.80",
               "date": "2026-12-27",
@@ -437,16 +445,6 @@
                 "Laser Tag specials: near-invisible Ghost, a healing Medic Can, or a Barrier wall of light. Pick one in your loadout.",
                 "Every Laser Tag mode can now be played in the Adventure worlds.",
                 "Four new songs, plus new voices for the hosts, your pilot and the soldiers."
-              ]
-            },
-            {
-              "version": "0.6.71",
-              "date": "2026-12-22",
-              "changes": [
-                "Brick Adventure with friends: the host steps into the Shrink Ray and the whole party goes in. Fight the same enemies and the Brick Boss together; coins, Golden Bricks, brick bags, stars and achievements are shared.",
-                "Build in Adventure worlds: every world you open is now a place to build. Pick a set at the SET SHELF, then choose the world under WHERE.",
-                "Starship: a gold Fuel Dock loads your Golden Bricks for you, with a new take-off, flight and landing, aim markers and a results card.",
-                "Brick City: other builders in town can now see your emotes."
               ]
             }
           ]
