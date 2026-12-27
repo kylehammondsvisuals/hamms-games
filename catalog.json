@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-27T00:50:33.056Z",
+  "generatedAt": "2026-12-27T05:14:09.725Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,26 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.78",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.78/BrickWorkshop-0.6.78.zip",
-          "sha256": "d477b9dbc0745d428e00f11a23624dfb73eacf3600b085e7189c417b8b23274a",
-          "size": 1434961391,
+          "version": "0.6.79",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.79/BrickWorkshop-0.6.79.zip",
+          "sha256": "2af8b61810deb7f37385d22e9c6c47e6112e89493c0b42ae313565d59d7d0e4a",
+          "size": 1435042327,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-27",
           "patchNotes": [
+            {
+              "version": "0.6.79",
+              "date": "2026-12-27",
+              "changes": [
+                "Brick Aces: race the clock. A course of rings on every map, with a ghost flying the fastest run beside you and its route hanging in the air. Race friends at the same time.",
+                "The people of Brick City know where they're going now: along the pavements, over the crossings when the light is with them, a stop at a shop window. No more walking in circles.",
+                "Brick Aces: the opening film rides along with the launch.",
+                "iPhone and iPad: a new mini golf swing with room for full power, and the next hole works with one tap."
+              ]
+            },
             {
               "version": "0.6.78",
               "date": "2026-12-27",
@@ -323,33 +333,32 @@
                 "Brick City: BACK TO THE WORKSHOP in the pause menu, walls at the edge of town, a safety net if you fall off the map.",
                 "Controller: name your Gallery art, flip Photo Book pages and play record store songs on a controller.",
                 "Pet shop previews and trophy wall fixes."
-              ]
-            },
-            {
-              "version": "0.6.69",
-              "date": "2026-12-21",
-              "changes": [
-                "NEW GAME: Stack Up! in the Game Corner. Climb a tower of giant bricks and everyday objects stacked into the sky: six zones, six stars, checkpoint flags, double jump. In a party, rope up together (or in pairs), dangle off edges and haul each other back up",
-                "Brick Adventure: two new worlds, Dino Island (volcano, raptors and a T-Rex you can take over) and Neon Metro (night city, elevated train, jukebox stage)",
-                "More stars in every Adventure world, and every map redrawn as a clean game map",
-                "New characters and quests: Dr. Fern's dino eggs, Mayor Penny's band and more",
-                "50 new Picture Builds about life right now"
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.78",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.78/BrickWorkshop-0.6.78.zip",
-          "sha256": "d477b9dbc0745d428e00f11a23624dfb73eacf3600b085e7189c417b8b23274a",
-          "size": 1434961391,
+          "version": "0.6.79",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.79/BrickWorkshop-0.6.79.zip",
+          "sha256": "2af8b61810deb7f37385d22e9c6c47e6112e89493c0b42ae313565d59d7d0e4a",
+          "size": 1435042327,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
           "released": "2026-12-27",
           "patchNotes": [
+            {
+              "version": "0.6.79",
+              "date": "2026-12-27",
+              "changes": [
+                "Brick Aces: race the clock. A course of rings on every map, with a ghost flying the fastest run beside you and its route hanging in the air. Race friends at the same time.",
+                "The people of Brick City know where they're going now: along the pavements, over the crossings when the light is with them, a stop at a shop window. No more walking in circles.",
+                "Brick Aces: the opening film rides along with the launch.",
+                "iPhone and iPad: a new mini golf swing with room for full power, and the next hole works with one tap."
+              ]
+            },
             {
               "version": "0.6.78",
               "date": "2026-12-27",
@@ -442,17 +451,6 @@
                 "Brick City: BACK TO THE WORKSHOP in the pause menu, walls at the edge of town, a safety net if you fall off the map.",
                 "Controller: name your Gallery art, flip Photo Book pages and play record store songs on a controller.",
                 "Pet shop previews and trophy wall fixes."
-              ]
-            },
-            {
-              "version": "0.6.69",
-              "date": "2026-12-21",
-              "changes": [
-                "NEW GAME: Stack Up! in the Game Corner. Climb a tower of giant bricks and everyday objects stacked into the sky: six zones, six stars, checkpoint flags, double jump. In a party, rope up together (or in pairs), dangle off edges and haul each other back up",
-                "Brick Adventure: two new worlds, Dino Island (volcano, raptors and a T-Rex you can take over) and Neon Metro (night city, elevated train, jukebox stage)",
-                "More stars in every Adventure world, and every map redrawn as a clean game map",
-                "New characters and quests: Dr. Fern's dino eggs, Mayor Penny's band and more",
-                "50 new Picture Builds about life right now"
               ]
             }
           ]
