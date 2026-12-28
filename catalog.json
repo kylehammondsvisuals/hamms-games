@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-27T20:00:00.484Z",
+  "generatedAt": "2026-12-28T02:31:19.237Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,24 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.81",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.81/BrickWorkshop-0.6.81.zip",
-          "sha256": "73f0c9b3a254f4450b41afde3b710f68891f5cf6318730c65ee1b3bd4beefb42",
-          "size": 1446968401,
+          "version": "0.6.82",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.82/BrickWorkshop-0.6.82.zip",
+          "sha256": "8139afd21f1b25f5537ee5043801be64157cb4f6fe6d6b2e7b7428330213263c",
+          "size": 1446993232,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-27",
+          "released": "2026-12-28",
           "patchNotes": [
+            {
+              "version": "0.6.82",
+              "date": "2026-12-28",
+              "changes": [
+                "Smoother everywhere: the workshop draws far less, slower computers run every mode much better, and the picture sharpens back up by itself when there's room. New Frame rate setting on the Computer.",
+                "Chess: the square you're about to move to lights up green, or red if you're taking a piece."
+              ]
+            },
             {
               "version": "0.6.81",
               "date": "2026-12-27",
@@ -319,33 +327,30 @@
                 "Inspect your gun: hold up on the D-pad, or press R.",
                 "Kill streaks, kill cam, gun charms and a winners circle for the top three.",
                 "Steadier online play."
-              ]
-            },
-            {
-              "version": "0.6.72",
-              "date": "2026-12-23",
-              "changes": [
-                "New Laser Tag mode, Brick Raid: drop into a world full of brick machines, search it for loot, then get out on a lift with your bag. Solo or with friends. Beware the Overseer.",
-                "Golden stars: the rarest raid loot. Carry one out and it joins your star collection.",
-                "Laser Tag specials: near-invisible Ghost, a healing Medic Can, or a Barrier wall of light. Pick one in your loadout.",
-                "Every Laser Tag mode can now be played in the Adventure worlds.",
-                "Four new songs, plus new voices for the hosts, your pilot and the soldiers."
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.81",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.81/BrickWorkshop-0.6.81.zip",
-          "sha256": "73f0c9b3a254f4450b41afde3b710f68891f5cf6318730c65ee1b3bd4beefb42",
-          "size": 1446968401,
+          "version": "0.6.82",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.82/BrickWorkshop-0.6.82.zip",
+          "sha256": "8139afd21f1b25f5537ee5043801be64157cb4f6fe6d6b2e7b7428330213263c",
+          "size": 1446993232,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-27",
+          "released": "2026-12-28",
           "patchNotes": [
+            {
+              "version": "0.6.82",
+              "date": "2026-12-28",
+              "changes": [
+                "Smoother everywhere: the workshop draws far less, slower computers run every mode much better, and the picture sharpens back up by itself when there's room. New Frame rate setting on the Computer.",
+                "Chess: the square you're about to move to lights up green, or red if you're taking a piece."
+              ]
+            },
             {
               "version": "0.6.81",
               "date": "2026-12-27",
@@ -434,17 +439,6 @@
                 "Inspect your gun: hold up on the D-pad, or press R.",
                 "Kill streaks, kill cam, gun charms and a winners circle for the top three.",
                 "Steadier online play."
-              ]
-            },
-            {
-              "version": "0.6.72",
-              "date": "2026-12-23",
-              "changes": [
-                "New Laser Tag mode, Brick Raid: drop into a world full of brick machines, search it for loot, then get out on a lift with your bag. Solo or with friends. Beware the Overseer.",
-                "Golden stars: the rarest raid loot. Carry one out and it joins your star collection.",
-                "Laser Tag specials: near-invisible Ghost, a healing Medic Can, or a Barrier wall of light. Pick one in your loadout.",
-                "Every Laser Tag mode can now be played in the Adventure worlds.",
-                "Four new songs, plus new voices for the hosts, your pilot and the soldiers."
               ]
             }
           ]
