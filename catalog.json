@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-29T21:33:22.700Z",
+  "generatedAt": "2026-12-29T21:39:14.763Z",
   "games": [
     {
       "id": "sweetfang",
@@ -711,6 +711,128 @@
         }
       },
       "minLauncherVersion": "1.3.0"
+    },
+    {
+      "id": "dga-2027",
+      "title": "DGA 2027",
+      "publisher": "HAMMS Studios",
+      "partner": false,
+      "status": "released",
+      "featured": true,
+      "order": 3,
+      "type": "download",
+      "tagline": "Five courses. One line. Rip it.",
+      "description": "Big-league disc golf, built the way the major sports games are. Pull the stick back, rip it forward and shape the shot: hyzer, anhyzer, nose angle and wind all count. Play five full 18-hole courses through fall woods, a summer lake, deep snow, red desert and spring blossoms. Turn pro and climb three tours in Career, unlock the DGA's stars along the way, or pick a username and throw against friends online.",
+      "features": [
+        "Five full 18-hole courses, each with its own season",
+        "Career mode: ten events a season, three tours, two majors, training and sponsors",
+        "Eight golfers, six of them unlocked by what you do in Career",
+        "Online for up to 4 players: usernames, friends, invites, quick match and leaderboards",
+        "Real disc flight: speed, glide, turn and fade for every disc in the bag",
+        "A full broadcast: announcer, replays, leaderboards and celebrations",
+        "Play on PlayStation or Xbox controller, or mouse and keyboard"
+      ],
+      "genres": [
+        "Sports",
+        "Simulation",
+        "Multiplayer"
+      ],
+      "engine": "Godot 4",
+      "players": "1-4 players online",
+      "media": {
+        "cover": "games/dga-2027/cover.jpg",
+        "banner": "games/dga-2027/banner.jpg",
+        "hero": "games/dga-2027/hero.jpg",
+        "logo": "games/dga-2027/logo.png",
+        "logoInBanner": true,
+        "screenshots": [
+          "games/dga-2027/screenshot-1.jpg",
+          "games/dga-2027/screenshot-2.jpg",
+          "games/dga-2027/screenshot-3.jpg",
+          "games/dga-2027/screenshot-4.jpg",
+          "games/dga-2027/screenshot-5.jpg",
+          "games/dga-2027/screenshot-6.jpg",
+          "games/dga-2027/screenshot-7.jpg"
+        ],
+        "trailer": "games/dga-2027/trailer.mp4"
+      },
+      "requirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+          "ram": "8 GB",
+          "gpu": "NVIDIA GTX 1060 6 GB / AMD RX 580",
+          "storage": "2 GB",
+          "check": {
+            "ramGB": 8,
+            "cores": 4,
+            "dedicatedGPU": true
+          }
+        },
+        "recommended": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7-9750H / AMD Ryzen 7 3700X",
+          "ram": "16 GB",
+          "gpu": "NVIDIA RTX 2060 or better",
+          "storage": "2 GB, SSD",
+          "check": {
+            "ramGB": 16,
+            "cores": 6,
+            "dedicatedGPU": true
+          }
+        }
+      },
+      "executable": "DGA_2027.exe",
+      "shaderCacheDirs": [
+        "{appdata}/Godot/app_userdata/DGA 2027/shader_cache"
+      ],
+      "singleBuild": true,
+      "builds": {
+        "standard": {
+          "label": "High",
+          "version": "1.0.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.0.0/DGA_2027-1.0.0.zip",
+          "sha256": "40acae5fd9e49c516270217b95e39cc48a988dcfcf5575e27aa493157f2897b2",
+          "size": 565616943,
+          "executable": "DGA_2027.exe",
+          "launchArgs": [],
+          "released": "2026-12-29",
+          "patchNotes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-29",
+              "changes": [
+                "First release of DGA 2027",
+                "Five full 18-hole courses, each in its own season",
+                "Career mode with three tours, training, sponsors and golfers to unlock",
+                "Online for up to 4 players: friends, invites, quick match and leaderboards"
+              ]
+            }
+          ]
+        },
+        "lite": {
+          "label": "High",
+          "version": "1.0.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.0.0/DGA_2027-1.0.0.zip",
+          "sha256": "40acae5fd9e49c516270217b95e39cc48a988dcfcf5575e27aa493157f2897b2",
+          "size": 565616943,
+          "executable": "DGA_2027.exe",
+          "launchArgs": [],
+          "released": "2026-12-29",
+          "patchNotes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-29",
+              "changes": [
+                "First release of DGA 2027",
+                "Five full 18-hole courses, each in its own season",
+                "Career mode with three tours, training, sponsors and golfers to unlock",
+                "Online for up to 4 players: friends, invites, quick match and leaderboards"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "off-the-books",
