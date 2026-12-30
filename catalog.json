@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-30T05:18:08.875Z",
+  "generatedAt": "2026-12-30T12:24:22.368Z",
   "games": [
     {
       "id": "sweetfang",
@@ -729,6 +729,7 @@
         "Eight golfers, six of them unlocked by what you do in Career",
         "Online for up to 4 players: usernames, friends, invites, quick match and leaderboards",
         "Real disc flight: speed, glide, turn and fade for every disc in the bag",
+        "A real gallery: fans line every hole and react to your shots",
         "A full broadcast: announcer, replays, leaderboards and celebrations",
         "Play on PlayStation or Xbox controller, or mouse and keyboard"
       ],
@@ -790,14 +791,27 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "1.1.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.1.0/DGA_2027-1.1.0.zip",
-          "sha256": "e4824ce48d710eccdb14a4bd936bb4615e70c9fd2693c5145b3e00170b98168d",
-          "size": 636932596,
+          "version": "1.2.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.2.0/DGA_2027-1.2.0.zip",
+          "sha256": "56c8c21f1fe2ab30c927196afc0cb641d545a91b66a2f53e000c77392a2a35fd",
+          "size": 642785041,
           "executable": "DGA_2027.exe",
           "launchArgs": [],
           "released": "2026-12-30",
           "patchNotes": [
+            {
+              "version": "1.2.0",
+              "date": "2026-12-30",
+              "changes": [
+                "Tournament crowds on every hole: fans behind the ropes who clap, cheer and groan at your shots",
+                "Sponsor boards, tents, flags and camera crews around the tees and greens",
+                "Celebrations now play in front of the fans",
+                "New film-style lighting for close-ups and celebrations",
+                "Better faces: real teeth, warmer smiles, bigger celebrations",
+                "Richer ground: wildflowers, stones and twigs, with sagebrush and agave in the desert",
+                "Cleaner Quick Round and Career menus"
+              ]
+            },
             {
               "version": "1.1.0",
               "date": "2026-12-30",
@@ -823,14 +837,27 @@
         },
         "lite": {
           "label": "High",
-          "version": "1.1.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.1.0/DGA_2027-1.1.0.zip",
-          "sha256": "e4824ce48d710eccdb14a4bd936bb4615e70c9fd2693c5145b3e00170b98168d",
-          "size": 636932596,
+          "version": "1.2.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.2.0/DGA_2027-1.2.0.zip",
+          "sha256": "56c8c21f1fe2ab30c927196afc0cb641d545a91b66a2f53e000c77392a2a35fd",
+          "size": 642785041,
           "executable": "DGA_2027.exe",
           "launchArgs": [],
           "released": "2026-12-30",
           "patchNotes": [
+            {
+              "version": "1.2.0",
+              "date": "2026-12-30",
+              "changes": [
+                "Tournament crowds on every hole: fans behind the ropes who clap, cheer and groan at your shots",
+                "Sponsor boards, tents, flags and camera crews around the tees and greens",
+                "Celebrations now play in front of the fans",
+                "New film-style lighting for close-ups and celebrations",
+                "Better faces: real teeth, warmer smiles, bigger celebrations",
+                "Richer ground: wildflowers, stones and twigs, with sagebrush and agave in the desert",
+                "Cleaner Quick Round and Career menus"
+              ]
+            },
             {
               "version": "1.1.0",
               "date": "2026-12-30",
