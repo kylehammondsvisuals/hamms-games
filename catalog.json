@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-30T03:31:14.792Z",
+  "generatedAt": "2026-12-30T03:50:41.860Z",
   "games": [
     {
       "id": "sweetfang",
@@ -839,7 +839,7 @@
       "title": "AXE LEAGUE 27",
       "publisher": "HAMMS Studios",
       "partner": false,
-      "status": "coming-soon",
+      "status": "released",
       "featured": true,
       "order": 4,
       "type": "download",
@@ -908,7 +908,52 @@
         "{appdata}/Godot/app_userdata/AXE LEAGUE 27/shader_cache"
       ],
       "singleBuild": true,
-      "builds": {}
+      "builds": {
+        "standard": {
+          "label": "High",
+          "version": "1.0.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.0.0/AXE_LEAGUE_27-1.0.0.zip",
+          "sha256": "626eb716ba48046fb7a95c06fdb7a1447c45b48b4bd4d87c7556ba0efcd01226",
+          "size": 405177070,
+          "executable": "AXE_LEAGUE_27.exe",
+          "launchArgs": [],
+          "released": "2026-12-30",
+          "patchNotes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-30",
+              "changes": [
+                "First release of AXE LEAGUE 27",
+                "Eight throwers, the Tour bracket, quick match, 2 players and practice",
+                "Online matches with friends, invites, quick match, rematches and top scores",
+                "Real axe flight: power and timing decide whether it sticks"
+              ]
+            }
+          ]
+        },
+        "lite": {
+          "label": "High",
+          "version": "1.0.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.0.0/AXE_LEAGUE_27-1.0.0.zip",
+          "sha256": "626eb716ba48046fb7a95c06fdb7a1447c45b48b4bd4d87c7556ba0efcd01226",
+          "size": 405177070,
+          "executable": "AXE_LEAGUE_27.exe",
+          "launchArgs": [],
+          "released": "2026-12-30",
+          "patchNotes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-30",
+              "changes": [
+                "First release of AXE LEAGUE 27",
+                "Eight throwers, the Tour bracket, quick match, 2 players and practice",
+                "Online matches with friends, invites, quick match, rematches and top scores",
+                "Real axe flight: power and timing decide whether it sticks"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "off-the-books",
