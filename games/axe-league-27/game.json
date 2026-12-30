@@ -1,0 +1,75 @@
+{
+  "id": "axe-league-27",
+  "title": "AXE LEAGUE 27",
+  "publisher": "HAMMS Studios",
+  "partner": false,
+  "status": "released",
+  "featured": true,
+  "order": 4,
+  "type": "download",
+  "tagline": "Twelve feet. Ten throws. Stick it.",
+  "description": "Pro axe throwing with the big-league treatment. Pull the stick back, wait for the axe to come around, then drive it forward. Power, timing and a steady hand decide whether it sticks or hits the floor. Pick from eight throwers, fight through the Tour bracket, call the corners for eight points, and take it online against friends or anybody who's around.",
+  "features": [
+    "Real axe flight: power and timing decide the turn, and only a clean turn sticks",
+    "The Tour: quarterfinal, semifinal and final, one loss and you're out",
+    "Eight throwers with their own ratings, axes and style",
+    "Online matches: usernames, friends, invites, quick match, rematches and top scores",
+    "2 players on the same couch, plus practice",
+    "A full broadcast: announcer, slow motion, crowd and celebrations",
+    "Play on PlayStation or Xbox controller, or mouse and keyboard"
+  ],
+  "genres": [
+    "Sports",
+    "Arcade",
+    "Multiplayer"
+  ],
+  "engine": "Godot 4",
+  "players": "1-2 players, local or online",
+  "media": {
+    "cover": "cover.jpg",
+    "banner": "banner.jpg",
+    "hero": "hero.jpg",
+    "logo": "logo.png",
+    "logoInBanner": true,
+    "screenshots": [
+      "screenshot-1.jpg",
+      "screenshot-2.jpg",
+      "screenshot-3.jpg",
+      "screenshot-4.jpg",
+      "screenshot-5.jpg",
+      "screenshot-6.jpg",
+      "screenshot-7.jpg"
+    ]
+  },
+  "requirements": {
+    "minimum": {
+      "os": "Windows 10 64-bit",
+      "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
+      "ram": "8 GB",
+      "gpu": "NVIDIA GTX 1060 6 GB / AMD RX 580",
+      "storage": "2 GB",
+      "check": {
+        "ramGB": 8,
+        "cores": 4,
+        "dedicatedGPU": true
+      }
+    },
+    "recommended": {
+      "os": "Windows 10/11 64-bit",
+      "cpu": "Intel Core i7-9750H / AMD Ryzen 7 3700X",
+      "ram": "16 GB",
+      "gpu": "NVIDIA RTX 2060 or better",
+      "storage": "2 GB, SSD",
+      "check": {
+        "ramGB": 16,
+        "cores": 6,
+        "dedicatedGPU": true
+      }
+    }
+  },
+  "executable": "AXE_LEAGUE_27.exe",
+  "shaderCacheDirs": [
+    "{appdata}/Godot/app_userdata/AXE LEAGUE 27/shader_cache"
+  ],
+  "singleBuild": true
+}
