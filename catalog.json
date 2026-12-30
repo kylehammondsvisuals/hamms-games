@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-30T04:49:20.737Z",
+  "generatedAt": "2026-12-30T05:09:41.774Z",
   "games": [
     {
       "id": "sweetfang",
@@ -790,14 +790,25 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "1.0.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.0.0/DGA_2027-1.0.0.zip",
-          "sha256": "40acae5fd9e49c516270217b95e39cc48a988dcfcf5575e27aa493157f2897b2",
-          "size": 565616943,
+          "version": "1.1.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.1.0/DGA_2027-1.1.0.zip",
+          "sha256": "e4824ce48d710eccdb14a4bd936bb4615e70c9fd2693c5145b3e00170b98168d",
+          "size": 636932596,
           "executable": "DGA_2027.exe",
           "launchArgs": [],
-          "released": "2026-12-29",
+          "released": "2026-12-30",
           "patchNotes": [
+            {
+              "version": "1.1.0",
+              "date": "2026-12-30",
+              "changes": [
+                "Realistic hair: real strands on all eight golfers, with braids, beards and loose hair that moves",
+                "Medium looks better and runs much faster: new tree shade, mowed fairways and softer light",
+                "Low is no longer grainy",
+                "New frame rate setting: 30, 60, 120 or automatic",
+                "New player photos and loading screens"
+              ]
+            },
             {
               "version": "1.0.0",
               "date": "2026-12-29",
@@ -812,14 +823,25 @@
         },
         "lite": {
           "label": "High",
-          "version": "1.0.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.0.0/DGA_2027-1.0.0.zip",
-          "sha256": "40acae5fd9e49c516270217b95e39cc48a988dcfcf5575e27aa493157f2897b2",
-          "size": 565616943,
+          "version": "1.1.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.1.0/DGA_2027-1.1.0.zip",
+          "sha256": "e4824ce48d710eccdb14a4bd936bb4615e70c9fd2693c5145b3e00170b98168d",
+          "size": 636932596,
           "executable": "DGA_2027.exe",
           "launchArgs": [],
-          "released": "2026-12-29",
+          "released": "2026-12-30",
           "patchNotes": [
+            {
+              "version": "1.1.0",
+              "date": "2026-12-30",
+              "changes": [
+                "Realistic hair: real strands on all eight golfers, with braids, beards and loose hair that moves",
+                "Medium looks better and runs much faster: new tree shade, mowed fairways and softer light",
+                "Low is no longer grainy",
+                "New frame rate setting: 30, 60, 120 or automatic",
+                "New player photos and loading screens"
+              ]
+            },
             {
               "version": "1.0.0",
               "date": "2026-12-29",
