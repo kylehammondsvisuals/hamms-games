@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-30T04:40:32.259Z",
+  "generatedAt": "2026-12-30T04:42:13.156Z",
   "games": [
     {
       "id": "sweetfang",
@@ -1372,7 +1372,7 @@
       "title": "OPEN HAND 27",
       "publisher": "HAMMS Studios",
       "partner": false,
-      "status": "coming-soon",
+      "status": "released",
       "featured": true,
       "order": 5,
       "type": "download",
@@ -1442,7 +1442,54 @@
         "{appdata}/Godot/app_userdata/OPEN HAND 27/shader_cache"
       ],
       "singleBuild": true,
-      "builds": {}
+      "builds": {
+        "standard": {
+          "label": "High",
+          "version": "1.0.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/open-hand-27-v1.0.0/OPEN_HAND_27-1.0.0.zip",
+          "sha256": "d6d957764193627326c9c4ca0d9bbbb41b9191fca4fb29b188933527a99892a9",
+          "size": 218512678,
+          "executable": "OPEN_HAND_27.exe",
+          "launchArgs": [],
+          "released": "2026-12-30",
+          "patchNotes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-30",
+              "changes": [
+                "First release of OPEN HAND 27",
+                "Ten fighters, two divisions, and a Ladder to climb for the belt",
+                "Quick Fight against the computer, or two players on one couch",
+                "Palm-to-cheek contact, swinging hair, and the Heat Cam replay",
+                "Ring announcer, walkouts, ten counts and judges"
+              ]
+            }
+          ]
+        },
+        "lite": {
+          "label": "High",
+          "version": "1.0.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/open-hand-27-v1.0.0/OPEN_HAND_27-1.0.0.zip",
+          "sha256": "d6d957764193627326c9c4ca0d9bbbb41b9191fca4fb29b188933527a99892a9",
+          "size": 218512678,
+          "executable": "OPEN_HAND_27.exe",
+          "launchArgs": [],
+          "released": "2026-12-30",
+          "patchNotes": [
+            {
+              "version": "1.0.0",
+              "date": "2026-12-30",
+              "changes": [
+                "First release of OPEN HAND 27",
+                "Ten fighters, two divisions, and a Ladder to climb for the belt",
+                "Quick Fight against the computer, or two players on one couch",
+                "Palm-to-cheek contact, swinging hair, and the Heat Cam replay",
+                "Ring announcer, walkouts, ten counts and judges"
+              ]
+            }
+          ]
+        }
+      }
     }
   ]
 }
