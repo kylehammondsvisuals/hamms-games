@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-30T12:24:22.368Z",
+  "generatedAt": "2026-12-30T18:50:15.676Z",
   "games": [
     {
       "id": "sweetfang",
@@ -960,14 +960,21 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "1.0.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.0.0/AXE_LEAGUE_27-1.0.0.zip",
-          "sha256": "626eb716ba48046fb7a95c06fdb7a1447c45b48b4bd4d87c7556ba0efcd01226",
-          "size": 405177070,
+          "version": "1.2.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.2.0/AXE_LEAGUE_27-1.2.0.zip",
+          "sha256": "876b8e8d6513ef986abb47760b968ab9060016799bad49e99501957f04fe74a4",
+          "size": 617423512,
           "executable": "AXE_LEAGUE_27.exe",
           "launchArgs": [],
           "released": "2026-12-30",
           "patchNotes": [
+            {
+              "version": "1.2.0",
+              "date": "2026-12-30",
+              "changes": [
+                "A whole new look: real individual hair, lifelike skin, eyes and expressions, natural celebrations, jackets that swing and fold, new arena lighting and beams, a full 3D crowd and instant replays."
+              ]
+            },
             {
               "version": "1.0.0",
               "date": "2026-12-30",
@@ -982,14 +989,21 @@
         },
         "lite": {
           "label": "High",
-          "version": "1.0.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.0.0/AXE_LEAGUE_27-1.0.0.zip",
-          "sha256": "626eb716ba48046fb7a95c06fdb7a1447c45b48b4bd4d87c7556ba0efcd01226",
-          "size": 405177070,
+          "version": "1.2.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.2.0/AXE_LEAGUE_27-1.2.0.zip",
+          "sha256": "876b8e8d6513ef986abb47760b968ab9060016799bad49e99501957f04fe74a4",
+          "size": 617423512,
           "executable": "AXE_LEAGUE_27.exe",
           "launchArgs": [],
           "released": "2026-12-30",
           "patchNotes": [
+            {
+              "version": "1.2.0",
+              "date": "2026-12-30",
+              "changes": [
+                "A whole new look: real individual hair, lifelike skin, eyes and expressions, natural celebrations, jackets that swing and fold, new arena lighting and beams, a full 3D crowd and instant replays."
+              ]
+            },
             {
               "version": "1.0.0",
               "date": "2026-12-30",
