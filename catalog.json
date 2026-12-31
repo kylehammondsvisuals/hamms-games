@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-31T02:06:33.896Z",
+  "generatedAt": "2026-12-31T02:09:06.700Z",
   "games": [
     {
       "id": "sweetfang",
@@ -944,14 +944,21 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "1.2.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.2.0/AXE_LEAGUE_27-1.2.0.zip",
-          "sha256": "876b8e8d6513ef986abb47760b968ab9060016799bad49e99501957f04fe74a4",
-          "size": 617423512,
+          "version": "1.3.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.3.0/AXE_LEAGUE_27-1.3.0.zip",
+          "sha256": "42aa8658c3debdd93643465a9f19359760737346c3246fc374d2a70979449107",
+          "size": 617439189,
           "executable": "AXE_LEAGUE_27.exe",
           "launchArgs": [],
-          "released": "2026-12-30",
+          "released": "2026-12-31",
           "patchNotes": [
+            {
+              "version": "1.3.0",
+              "date": "2026-12-31",
+              "changes": [
+                "Online, rebuilt: matches survive a dropped connection and pick up on the same throw, quick match finds people faster and always gives you a private room, rematches after quick matches, and fair results when somebody leaves."
+              ]
+            },
             {
               "version": "1.2.0",
               "date": "2026-12-30",
@@ -973,14 +980,21 @@
         },
         "lite": {
           "label": "High",
-          "version": "1.2.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.2.0/AXE_LEAGUE_27-1.2.0.zip",
-          "sha256": "876b8e8d6513ef986abb47760b968ab9060016799bad49e99501957f04fe74a4",
-          "size": 617423512,
+          "version": "1.3.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.3.0/AXE_LEAGUE_27-1.3.0.zip",
+          "sha256": "42aa8658c3debdd93643465a9f19359760737346c3246fc374d2a70979449107",
+          "size": 617439189,
           "executable": "AXE_LEAGUE_27.exe",
           "launchArgs": [],
-          "released": "2026-12-30",
+          "released": "2026-12-31",
           "patchNotes": [
+            {
+              "version": "1.3.0",
+              "date": "2026-12-31",
+              "changes": [
+                "Online, rebuilt: matches survive a dropped connection and pick up on the same throw, quick match finds people faster and always gives you a private room, rematches after quick matches, and fair results when somebody leaves."
+              ]
+            },
             {
               "version": "1.2.0",
               "date": "2026-12-30",
