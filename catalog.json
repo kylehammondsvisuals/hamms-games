@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-31T18:02:35.971Z",
+  "generatedAt": "2026-12-31T18:03:18.620Z",
   "games": [
     {
       "id": "sweetfang",
@@ -1533,14 +1533,30 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "1.0.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/open-hand-27-v1.0.0/OPEN_HAND_27-1.0.0.zip",
-          "sha256": "d6d957764193627326c9c4ca0d9bbbb41b9191fca4fb29b188933527a99892a9",
-          "size": 218512678,
+          "version": "1.1.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/open-hand-27-v1.1.0/OPEN_HAND_27-1.1.0.zip",
+          "sha256": "3e674e0d01a852f1bf7514276ebbe7d37960f9b1bf0a73ea4f42e0c2ba24624d",
+          "size": 337651059,
           "executable": "OPEN_HAND_27.exe",
           "launchArgs": [],
-          "released": "2026-12-30",
+          "released": "2026-12-31",
           "patchNotes": [
+            {
+              "version": "1.1.0",
+              "date": "2026-12-31",
+              "changes": [
+                "Whole new look: every fighter, shirt, hairstyle, light and camera has been rebuilt",
+                "Real strand-by-strand hair, braids, fades and beards that move when the hand lands",
+                "Faces act now: they stare, brace, wince, yell and look dazed",
+                "New slap camera: you see the palm land, the red mark come up and the head snap",
+                "Fighters stand and slap like a real contest, both hands on the Post, with no more shaky moves",
+                "Tailored league shirts and pants that fit and fold like real cotton",
+                "Knockdowns fall clear of the Post, and the catchers and referee look right",
+                "New menus, fight screen, title logo and arena signs",
+                "Runs smoother and loads its effects before the fight starts",
+                "Put your own songs in a \"music\" folder next to the game to play them in the menus and walkouts"
+              ]
+            },
             {
               "version": "1.0.0",
               "date": "2026-12-30",
@@ -1556,14 +1572,30 @@
         },
         "lite": {
           "label": "High",
-          "version": "1.0.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/open-hand-27-v1.0.0/OPEN_HAND_27-1.0.0.zip",
-          "sha256": "d6d957764193627326c9c4ca0d9bbbb41b9191fca4fb29b188933527a99892a9",
-          "size": 218512678,
+          "version": "1.1.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/open-hand-27-v1.1.0/OPEN_HAND_27-1.1.0.zip",
+          "sha256": "3e674e0d01a852f1bf7514276ebbe7d37960f9b1bf0a73ea4f42e0c2ba24624d",
+          "size": 337651059,
           "executable": "OPEN_HAND_27.exe",
           "launchArgs": [],
-          "released": "2026-12-30",
+          "released": "2026-12-31",
           "patchNotes": [
+            {
+              "version": "1.1.0",
+              "date": "2026-12-31",
+              "changes": [
+                "Whole new look: every fighter, shirt, hairstyle, light and camera has been rebuilt",
+                "Real strand-by-strand hair, braids, fades and beards that move when the hand lands",
+                "Faces act now: they stare, brace, wince, yell and look dazed",
+                "New slap camera: you see the palm land, the red mark come up and the head snap",
+                "Fighters stand and slap like a real contest, both hands on the Post, with no more shaky moves",
+                "Tailored league shirts and pants that fit and fold like real cotton",
+                "Knockdowns fall clear of the Post, and the catchers and referee look right",
+                "New menus, fight screen, title logo and arena signs",
+                "Runs smoother and loads its effects before the fight starts",
+                "Put your own songs in a \"music\" folder next to the game to play them in the menus and walkouts"
+              ]
+            },
             {
               "version": "1.0.0",
               "date": "2026-12-30",
