@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-31T06:45:02.072Z",
+  "generatedAt": "2026-12-31T06:46:32.575Z",
   "games": [
     {
       "id": "sweetfang",
@@ -714,7 +714,7 @@
         "Online for up to 4 players: usernames, friends, invites, quick match and leaderboards",
         "Real disc flight: speed, glide, turn and fade for every disc in the bag",
         "A real gallery: fans line every hole and react to your shots",
-        "A full broadcast: announcer, replays, leaderboards and celebrations",
+        "A full broadcast: a two-man booth that follows your round, replays, leaderboards and celebrations",
         "Play on PlayStation or Xbox controller, or mouse and keyboard"
       ],
       "genres": [
@@ -747,7 +747,7 @@
           "cpu": "Intel Core i5-8400 / AMD Ryzen 5 2600",
           "ram": "8 GB",
           "gpu": "NVIDIA GTX 1060 6 GB / AMD RX 580",
-          "storage": "2 GB",
+          "storage": "3 GB",
           "check": {
             "ramGB": 8,
             "cores": 4,
@@ -759,7 +759,7 @@
           "cpu": "Intel Core i7-9750H / AMD Ryzen 7 3700X",
           "ram": "16 GB",
           "gpu": "NVIDIA RTX 2060 or better",
-          "storage": "2 GB, SSD",
+          "storage": "3 GB, SSD",
           "check": {
             "ramGB": 16,
             "cores": 6,
