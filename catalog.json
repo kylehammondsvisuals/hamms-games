@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-31T02:09:06.700Z",
+  "generatedAt": "2026-12-31T06:45:02.072Z",
   "games": [
     {
       "id": "sweetfang",
@@ -775,14 +775,27 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "1.2.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.2.0/DGA_2027-1.2.0.zip",
-          "sha256": "56c8c21f1fe2ab30c927196afc0cb641d545a91b66a2f53e000c77392a2a35fd",
-          "size": 642785041,
+          "version": "1.4.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.4.0/DGA_2027-1.4.0.zip",
+          "sha256": "77f53ea6eb646fc3e1bea58604b46cbb03065e25f65623fb8a97061d399d7f60",
+          "size": 1029748173,
           "executable": "DGA_2027.exe",
           "launchArgs": [],
-          "released": "2026-12-30",
+          "released": "2026-12-31",
           "patchNotes": [
+            {
+              "version": "1.4.0",
+              "date": "2026-12-31",
+              "changes": [
+                "New broadcast booth: Mack Delaney and Dutch Holloway call your round, with over 1,100 recorded calls that follow your score, streaks and rivals",
+                "New photo-real trees, grass, rocks and ground on all five courses",
+                "New lighting and colour on every course, and more realistic skin, eyes, hair and clothing",
+                "Real disc and chain physics: catches, spit-outs, rim hits and chains that swing",
+                "Fixed water: ponds now sit in the ground, and no basket is under water",
+                "Runs faster and looks better on Medium, and Low is no longer grainy",
+                "This is a bigger download, about 1 GB"
+              ]
+            },
             {
               "version": "1.2.0",
               "date": "2026-12-30",
@@ -821,14 +834,27 @@
         },
         "lite": {
           "label": "High",
-          "version": "1.2.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.2.0/DGA_2027-1.2.0.zip",
-          "sha256": "56c8c21f1fe2ab30c927196afc0cb641d545a91b66a2f53e000c77392a2a35fd",
-          "size": 642785041,
+          "version": "1.4.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/dga-2027-v1.4.0/DGA_2027-1.4.0.zip",
+          "sha256": "77f53ea6eb646fc3e1bea58604b46cbb03065e25f65623fb8a97061d399d7f60",
+          "size": 1029748173,
           "executable": "DGA_2027.exe",
           "launchArgs": [],
-          "released": "2026-12-30",
+          "released": "2026-12-31",
           "patchNotes": [
+            {
+              "version": "1.4.0",
+              "date": "2026-12-31",
+              "changes": [
+                "New broadcast booth: Mack Delaney and Dutch Holloway call your round, with over 1,100 recorded calls that follow your score, streaks and rivals",
+                "New photo-real trees, grass, rocks and ground on all five courses",
+                "New lighting and colour on every course, and more realistic skin, eyes, hair and clothing",
+                "Real disc and chain physics: catches, spit-outs, rim hits and chains that swing",
+                "Fixed water: ponds now sit in the ground, and no basket is under water",
+                "Runs faster and looks better on Medium, and Low is no longer grainy",
+                "This is a bigger download, about 1 GB"
+              ]
+            },
             {
               "version": "1.2.0",
               "date": "2026-12-30",
