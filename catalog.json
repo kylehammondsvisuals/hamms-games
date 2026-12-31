@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2026-12-30T20:38:41.567Z",
+  "generatedAt": "2026-12-31T02:06:33.896Z",
   "games": [
     {
       "id": "sweetfang",
@@ -221,16 +221,24 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "0.6.83",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.83/BrickWorkshop-0.6.83.zip",
-          "sha256": "099749cc65e839849260c80f869434af7b30a945049093ce92722e710becfcd4",
-          "size": 1532203014,
+          "version": "0.6.84",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.84/BrickWorkshop-0.6.84.zip",
+          "sha256": "6d7c5412b7b4967aad90435dcc1ad990ed773aac42d61d70aac7b7a7e4d0a2c7",
+          "size": 1532201910,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-30",
+          "released": "2026-12-31",
           "patchNotes": [
+            {
+              "version": "0.6.84",
+              "date": "2026-12-31",
+              "changes": [
+                "The 2X scope is fixed: you can see through it again, with a proper crosshair, on every gun it fits.",
+                "Nothing on the gun covers your dot any more, and the sight stays dead centre when you aim straight after switching guns. Everything from 0.6.83 is here too: the realistic guns, rebuilt maps and new menus."
+              ]
+            },
             {
               "version": "0.6.83",
               "date": "2026-12-30",
@@ -311,34 +319,30 @@
                 "Hair doesn't poke through hats any more, on any style.",
                 "Mini golf rounds can't get stuck, and the other players wait for their turn on the grass.",
                 "Fixed a crash when you level up, and people standing inside walls in Brick Adventure."
-              ]
-            },
-            {
-              "version": "0.6.74",
-              "date": "2026-12-25",
-              "changes": [
-                "Mini golf in Brick City: 18 holes, on your own or against friends online.",
-                "Talk to people walking around Brick City. Get along and they become your friend.",
-                "Your phone: press P, or left on the D-pad. Text friends, invite them, or call a street friend to help on one build.",
-                "Drive from the driver's seat.",
-                "Mini games rebuilt with their own places, better lighting and new sounds.",
-                "Brick City loads much faster, and the workshop entrance has a new look."
               ]
             }
           ]
         },
         "lite": {
           "label": "High",
-          "version": "0.6.83",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.83/BrickWorkshop-0.6.83.zip",
-          "sha256": "099749cc65e839849260c80f869434af7b30a945049093ce92722e710becfcd4",
-          "size": 1532203014,
+          "version": "0.6.84",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/brick-workshop-v0.6.84/BrickWorkshop-0.6.84.zip",
+          "sha256": "6d7c5412b7b4967aad90435dcc1ad990ed773aac42d61d70aac7b7a7e4d0a2c7",
+          "size": 1532201910,
           "executable": "BrickWorkshop.exe",
           "launchArgs": [
             "--disable-features=ImmersiveReadAnything,ReadAnything,ReadAnythingOmniboxChip,ReadAnythingSidePanel,HardwareMediaKeyHandling,GlobalMediaControls,MediaRouter,Glic"
           ],
-          "released": "2026-12-30",
+          "released": "2026-12-31",
           "patchNotes": [
+            {
+              "version": "0.6.84",
+              "date": "2026-12-31",
+              "changes": [
+                "The 2X scope is fixed: you can see through it again, with a proper crosshair, on every gun it fits.",
+                "Nothing on the gun covers your dot any more, and the sight stays dead centre when you aim straight after switching guns. Everything from 0.6.83 is here too: the realistic guns, rebuilt maps and new menus."
+              ]
+            },
             {
               "version": "0.6.83",
               "date": "2026-12-30",
@@ -419,18 +423,6 @@
                 "Hair doesn't poke through hats any more, on any style.",
                 "Mini golf rounds can't get stuck, and the other players wait for their turn on the grass.",
                 "Fixed a crash when you level up, and people standing inside walls in Brick Adventure."
-              ]
-            },
-            {
-              "version": "0.6.74",
-              "date": "2026-12-25",
-              "changes": [
-                "Mini golf in Brick City: 18 holes, on your own or against friends online.",
-                "Talk to people walking around Brick City. Get along and they become your friend.",
-                "Your phone: press P, or left on the D-pad. Text friends, invite them, or call a street friend to help on one build.",
-                "Drive from the driver's seat.",
-                "Mini games rebuilt with their own places, better lighting and new sounds.",
-                "Brick City loads much faster, and the workshop entrance has a new look."
               ]
             }
           ]
