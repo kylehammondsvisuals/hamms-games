@@ -28,19 +28,19 @@
   "engine": "Godot 4",
   "players": "1-2 players, local",
   "media": {
-    "cover": "cover.jpg",
-    "banner": "banner.jpg",
-    "hero": "hero.jpg",
-    "logo": "logo.png",
+    "cover": "cover-110.jpg",
+    "banner": "banner-110.jpg",
+    "hero": "hero-110.jpg",
+    "logo": "logo-110.png",
     "logoInBanner": true,
     "screenshots": [
-      "screenshot-1.jpg",
-      "screenshot-2.jpg",
-      "screenshot-3.jpg",
-      "screenshot-4.jpg",
-      "screenshot-5.jpg",
-      "screenshot-6.jpg",
-      "screenshot-7.jpg"
+      "shot110-1.jpg",
+      "shot110-2.jpg",
+      "shot110-3.jpg",
+      "shot110-4.jpg",
+      "shot110-5.jpg",
+      "shot110-6.jpg",
+      "shot110-7.jpg"
     ]
   },
   "requirements": {
