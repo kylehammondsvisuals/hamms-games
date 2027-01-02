@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2027-01-02T00:50:16.005Z",
+  "generatedAt": "2027-01-02T08:10:53.815Z",
   "games": [
     {
       "id": "sweetfang",
@@ -695,6 +695,111 @@
         }
       },
       "minLauncherVersion": "1.3.0"
+    },
+    {
+      "id": "pivot",
+      "title": "PIVOT!",
+      "publisher": "HAMMS Studios",
+      "partner": false,
+      "status": "released",
+      "featured": true,
+      "order": 2,
+      "type": "download",
+      "tagline": "Lift with your legs. Name with your heart.",
+      "description": "Grandpa Gus left you his tiny moving company, one rusty truck and Earl, a large man who came with the business. Name your company, then haul couches, pianos, fish tanks and a whole lot of boxes out of real homes on a real neighborhood street before the clock runs out. Call the crew to lift the heavy stuff, keep the client's treasures in one piece, level up, buy bigger trucks, hire weirder movers and take on SwiftLift, the drone-powered moving app run by Chad.",
+      "features": [
+        "Two-person carrying: take an end each, pivot it, tip it and work it round the corner",
+        "Name your own moving company and see it on the side of your truck",
+        "9 story jobs plus endless gigs, from a frat house to a haunted mansion",
+        "Realistic homes packed with furniture: everything that has to go is outlined",
+        "Hire a crew of 8 oddballs who haul, lift, snack and trip on their own",
+        "4 trucks, 4 offices, contracts and perks to level up",
+        "Play on keyboard and mouse, PlayStation or Xbox controller"
+      ],
+      "genres": [
+        "Comedy",
+        "Physics",
+        "Simulation"
+      ],
+      "engine": "Godot 4",
+      "players": "1 player + AI crew",
+      "media": {
+        "cover": "games/pivot/cover-300.jpg",
+        "banner": "games/pivot/banner-300.jpg",
+        "logo": "games/pivot/logo.png",
+        "logoInBanner": false,
+        "screenshots": [
+          "games/pivot/banner-300.jpg",
+          "games/pivot/shot300-1.jpg",
+          "games/pivot/shot300-2.jpg",
+          "games/pivot/shot300-3.jpg",
+          "games/pivot/shot300-4.jpg",
+          "games/pivot/shot300-5.jpg",
+          "games/pivot/shot300-6.jpg",
+          "games/pivot/shot300-7.jpg"
+        ],
+        "hero": "games/pivot/hero-300.jpg"
+      },
+      "requirements": {
+        "minimum": {
+          "os": "Windows 10 64-bit",
+          "cpu": "Intel Core i5 / AMD Ryzen 5",
+          "ram": "8 GB",
+          "gpu": "NVIDIA GTX 1060 / AMD RX 580",
+          "storage": "4 GB",
+          "check": {
+            "ramGB": 8,
+            "cores": 4,
+            "dedicatedGPU": true
+          }
+        },
+        "recommended": {
+          "os": "Windows 10/11 64-bit",
+          "cpu": "Intel Core i7 / AMD Ryzen 7",
+          "ram": "16 GB",
+          "gpu": "NVIDIA RTX 2060 / AMD RX 6600",
+          "storage": "4 GB",
+          "check": {
+            "ramGB": 16,
+            "cores": 6,
+            "dedicatedGPU": true
+          }
+        }
+      },
+      "executable": "PIVOT.exe",
+      "shaderCacheDirs": [
+        "{appdata}/Godot/app_userdata/PIVOT!/shader_cache"
+      ],
+      "builds": {
+        "standard": {
+          "label": "High",
+          "version": "3.0.0",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/pivot-v3.0.0/PIVOT-3.0.0.zip",
+          "sha256": "575db814dde036cedb0d833d3088b9bee99c41cf078e1d6d3d6ee3de2890ec31",
+          "size": 1320727098,
+          "executable": "PIVOT.exe",
+          "launchArgs": [],
+          "released": "2027-01-02",
+          "patchNotes": [
+            {
+              "version": "3.0.0",
+              "date": "2027-01-02",
+              "changes": [
+                "PIVOT! has been completely overhauled: realistic houses, people, trucks and light",
+                "Carrying with a partner is all new: you each take an end, hands stay on the piece, and you can pivot it, tip it on its side and work it round corners together",
+                "Real homes with real furniture: couches, wardrobes, pianos and arcade cabinets are laid over, turned and squeezed through doors",
+                "New crew movement: they bend their knees, lift, walk backwards and make room for you",
+                "The homeowner's stuff that has to go is outlined, so you can spot it in a full house",
+                "Big flat things like TVs ride lower in your hands so you can see over them",
+                "New title screen and store art",
+                "Much smoother: the neighborhood draws with about half the work, and the stutter when the crew grabs things is gone",
+                "AUTO graphics now tunes itself to your PC while you play",
+                "The very first job gets your graphics card ready and can take about a minute. After that, jobs load in seconds"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "dga-2027",
