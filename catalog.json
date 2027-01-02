@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2027-01-02T00:48:03.327Z",
+  "generatedAt": "2027-01-02T00:50:16.005Z",
   "games": [
     {
       "id": "sweetfang",
@@ -921,9 +921,9 @@
       "engine": "Godot 4",
       "players": "1-2 players, local or online",
       "media": {
-        "cover": "games/axe-league-27/cover.jpg",
-        "banner": "games/axe-league-27/banner.jpg",
-        "hero": "games/axe-league-27/hero.jpg",
+        "cover": "games/axe-league-27/cover-131.jpg",
+        "banner": "games/axe-league-27/banner-131.jpg",
+        "hero": "games/axe-league-27/hero-131.jpg",
         "logo": "games/axe-league-27/logo.png",
         "logoInBanner": true,
         "screenshots": [
