@@ -1,7 +1,7 @@
 {
   "studio": "HAMMS Studios",
   "schema": 2,
-  "generatedAt": "2027-01-01T06:32:06.140Z",
+  "generatedAt": "2027-01-02T00:48:03.327Z",
   "games": [
     {
       "id": "sweetfang",
@@ -970,14 +970,21 @@
       "builds": {
         "standard": {
           "label": "High",
-          "version": "1.3.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.3.0/AXE_LEAGUE_27-1.3.0.zip",
-          "sha256": "42aa8658c3debdd93643465a9f19359760737346c3246fc374d2a70979449107",
-          "size": 617439189,
+          "version": "1.3.1",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.3.1/AXE_LEAGUE_27-1.3.1.zip",
+          "sha256": "2b4a44a5228bfabdc8746a24a77b7b116892d60b141abe51313ee550aafdc4c1",
+          "size": 617439378,
           "executable": "AXE_LEAGUE_27.exe",
           "launchArgs": [],
-          "released": "2026-12-31",
+          "released": "2027-01-02",
           "patchNotes": [
+            {
+              "version": "1.3.1",
+              "date": "2027-01-02",
+              "changes": [
+                "Corner shots fixed: if any part of the blade is on the blue, it counts. Aim at a corner and it's called for you. The ring shows the real size of the corner, and a miss tells you how far off it was. The middle rings are judged by the whole blade too."
+              ]
+            },
             {
               "version": "1.3.0",
               "date": "2026-12-31",
@@ -1006,14 +1013,21 @@
         },
         "lite": {
           "label": "High",
-          "version": "1.3.0",
-          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.3.0/AXE_LEAGUE_27-1.3.0.zip",
-          "sha256": "42aa8658c3debdd93643465a9f19359760737346c3246fc374d2a70979449107",
-          "size": 617439189,
+          "version": "1.3.1",
+          "downloadUrl": "https://github.com/kylehammondsvisuals/hamms-games/releases/download/axe-league-27-v1.3.1/AXE_LEAGUE_27-1.3.1.zip",
+          "sha256": "2b4a44a5228bfabdc8746a24a77b7b116892d60b141abe51313ee550aafdc4c1",
+          "size": 617439378,
           "executable": "AXE_LEAGUE_27.exe",
           "launchArgs": [],
-          "released": "2026-12-31",
+          "released": "2027-01-02",
           "patchNotes": [
+            {
+              "version": "1.3.1",
+              "date": "2027-01-02",
+              "changes": [
+                "Corner shots fixed: if any part of the blade is on the blue, it counts. Aim at a corner and it's called for you. The ring shows the real size of the corner, and a miss tells you how far off it was. The middle rings are judged by the whole blade too."
+              ]
+            },
             {
               "version": "1.3.0",
               "date": "2026-12-31",
