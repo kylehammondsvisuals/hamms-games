@@ -10,9 +10,10 @@
   "tagline": "Lift with your legs. Name with your heart.",
   "description": "Grandpa Gus left you his tiny moving company, one rusty truck and Earl, a large man who came with the business. Name your company, then haul couches, pianos, fish tanks and a whole lot of boxes out of real homes on a real neighborhood street before the clock runs out. Call the crew to lift the heavy stuff, keep the client's treasures in one piece, level up, buy bigger trucks, hire weirder movers and take on SwiftLift, the drone-powered moving app run by Chad.",
   "features": [
+    "Two-person carrying: take an end each, pivot it, tip it and work it round the corner",
     "Name your own moving company and see it on the side of your truck",
     "9 story jobs plus endless gigs, from a frat house to a haunted mansion",
-    "Realistic homes packed with furniture: everything that has to go glows",
+    "Realistic homes packed with furniture: everything that has to go is outlined",
     "Hire a crew of 8 oddballs who haul, lift, snack and trip on their own",
     "4 trucks, 4 offices, contracts and perks to level up",
     "Play on keyboard and mouse, PlayStation or Xbox controller"
@@ -25,20 +26,21 @@
   "engine": "Godot 4",
   "players": "1 player + AI crew",
   "media": {
-    "cover": "cover.jpg",
-    "banner": "banner.jpg",
+    "cover": "cover-300.jpg",
+    "banner": "banner-300.jpg",
     "logo": "logo.png",
     "logoInBanner": false,
     "screenshots": [
-      "banner.jpg",
-      "screenshot-1.jpg",
-      "screenshot-2.jpg",
-      "screenshot-3.jpg",
-      "screenshot-4.jpg",
-      "screenshot-5.jpg",
-      "screenshot-6.jpg"
+      "banner-300.jpg",
+      "shot300-1.jpg",
+      "shot300-2.jpg",
+      "shot300-3.jpg",
+      "shot300-4.jpg",
+      "shot300-5.jpg",
+      "shot300-6.jpg",
+      "shot300-7.jpg"
     ],
-    "hero": "hero.jpg"
+    "hero": "hero-300.jpg"
   },
   "requirements": {
     "minimum": {
@@ -69,6 +71,5 @@
   "executable": "PIVOT.exe",
   "shaderCacheDirs": [
     "{appdata}/Godot/app_userdata/PIVOT!/shader_cache"
-  ],
-  "hidden": true
+  ]
 }
